@@ -50,7 +50,7 @@ android/key.properties
 *.keystore
 
 # Claude Code local settings
-.claude/settings.local.json
+.claude/
 
 
 # Build artifacts collected by tool/build.sh
