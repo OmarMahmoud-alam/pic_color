@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bubble_notification_channel">فقاعة Pic Color</string>
+    <string name="bubble_notification_title">الفقاعة شغالة</string>
+    <string name="bubble_notification_text">دوس على الفقاعة من أي تطبيق عشان تقرا ألوانه</string>
+    <string name="bubble_notification_stop">إيقاف</string>
+    <string name="bubble_notification_open">فتح التطبيق</string>
+    <string name="tile_bubble">فقاعة الألوان</string>
+    <string name="widget_description">الباليتة المفضلة، ودوس على أي لون تنسخه</string>
+    <string name="widget_label">الباليتة المفضلة</string>
+    <string name="widget_gallery">صورة من المعرض</string>
+    <string name="widget_camera">الكاميرا</string>
+    <string name="widget_empty">احفظ باليتة عشان تظهر هنا</string>
+</resources>

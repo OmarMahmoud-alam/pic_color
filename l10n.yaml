@@ -1,0 +1,9 @@
+# Flutter built-in localization (gen-l10n). Run `flutter gen-l10n` after
+# editing an .arb file, then `dart run tool/generate_locale_keys.dart`.
+arb-dir: lib/translate/l10n
+template-arb-file: app_en.arb
+output-dir: lib/translate/generated
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+use-escaping: true

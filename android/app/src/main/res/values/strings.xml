@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bubble_notification_channel">Pic Color bubble</string>
+    <string name="bubble_notification_title">The bubble is on</string>
+    <string name="bubble_notification_text">Tap the bubble in any app to read colors</string>
+    <string name="bubble_notification_stop">Stop</string>
+    <string name="bubble_notification_open">Open app</string>
+    <string name="tile_bubble">Color bubble</string>
+    <string name="widget_description">Your favourite palette; tap a color to copy it</string>
+    <string name="widget_label">Favourite palette</string>
+    <string name="widget_gallery">Gallery photo</string>
+    <string name="widget_camera">Camera</string>
+    <string name="widget_empty">Save a palette to see it here</string>
+</resources>

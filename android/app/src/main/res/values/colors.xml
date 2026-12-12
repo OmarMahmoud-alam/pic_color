@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The ✕ target shown while dragging the bubble (graphite design tokens). -->
+    <color name="dismiss_fill">#E61A1C22</color>
+    <color name="dismiss_fill_active">#FFE5484D</color>
+    <color name="dismiss_ring">#33FFFFFF</color>
+    <color name="dismiss_icon">#FFF4F4F6</color>
+	<color name="ic_launcher_background">#0E0F12</color>
+</resources>

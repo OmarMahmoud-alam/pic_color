@@ -1,0 +1,1611 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pic Color",
+  "@appTitle": {
+    "description": "key: appTitle"
+  },
+  "commonUpdateAvailable": "A new version ({version}) is available — update from the store",
+  "@commonUpdateAvailable": {
+    "description": "key: common.updateAvailable",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "commonRetry": "Try Again",
+  "@commonRetry": {
+    "description": "key: common.retry"
+  },
+  "commonErrorTitle": "Something went wrong",
+  "@commonErrorTitle": {
+    "description": "key: common.errorTitle"
+  },
+  "commonLinkFailed": "Couldn''t open this link on your device",
+  "@commonLinkFailed": {
+    "description": "key: common.linkFailed"
+  },
+  "commonToastSuccessTitle": "Done successfully",
+  "@commonToastSuccessTitle": {
+    "description": "key: common.toast.successTitle"
+  },
+  "commonToastFailureTitle": "Something went wrong",
+  "@commonToastFailureTitle": {
+    "description": "key: common.toast.failureTitle"
+  },
+  "commonToastInfoTitle": "Heads up",
+  "@commonToastInfoTitle": {
+    "description": "key: common.toast.infoTitle"
+  },
+  "commonTimeJustNow": "Just now",
+  "@commonTimeJustNow": {
+    "description": "key: common.time.justNow"
+  },
+  "commonTimeMinutesAgo": "{count, plural, =1{1 minute ago} other{{count} minutes ago}}",
+  "@commonTimeMinutesAgo": {
+    "description": "key: common.time.minutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commonTimeHoursAgo": "{count, plural, =1{1 hour ago} other{{count} hours ago}}",
+  "@commonTimeHoursAgo": {
+    "description": "key: common.time.hoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commonTimeYesterday": "Yesterday",
+  "@commonTimeYesterday": {
+    "description": "key: common.time.yesterday"
+  },
+  "commonTimeDaysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@commonTimeDaysAgo": {
+    "description": "key: common.time.daysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorsServer": "A server error occurred, please try again later",
+  "@errorsServer": {
+    "description": "key: errors.server"
+  },
+  "errorsValidation": "The submitted data is invalid",
+  "@errorsValidation": {
+    "description": "key: errors.validation"
+  },
+  "errorsUnauthorized": "Your session has expired, please sign in again",
+  "@errorsUnauthorized": {
+    "description": "key: errors.unauthorized"
+  },
+  "errorsForbidden": "You don''t have permission to do this",
+  "@errorsForbidden": {
+    "description": "key: errors.forbidden"
+  },
+  "errorsNoInternet": "No internet connection",
+  "@errorsNoInternet": {
+    "description": "key: errors.noInternet"
+  },
+  "errorsNetwork": "Couldn''t reach the server",
+  "@errorsNetwork": {
+    "description": "key: errors.network"
+  },
+  "errorsTimeout": "The connection timed out, please try again",
+  "@errorsTimeout": {
+    "description": "key: errors.timeout"
+  },
+  "errorsCancelled": "The request was cancelled",
+  "@errorsCancelled": {
+    "description": "key: errors.cancelled"
+  },
+  "errorsUnknown": "An unexpected error occurred, please try again",
+  "@errorsUnknown": {
+    "description": "key: errors.unknown"
+  },
+  "onboardingTitle1": "Double your profits and customers",
+  "@onboardingTitle1": {
+    "description": "key: onboarding.title1"
+  },
+  "onboardingSubtitle1": "Track new cleaning and laundry requests straight from the app and start working with one tap.",
+  "@onboardingSubtitle1": {
+    "description": "key: onboarding.subtitle1"
+  },
+  "onboardingTitle2": "Accept or decline with ease",
+  "@onboardingTitle2": {
+    "description": "key: onboarding.title2"
+  },
+  "onboardingSubtitle2": "Review each request''s details and decide if it suits you with one tap.",
+  "@onboardingSubtitle2": {
+    "description": "key: onboarding.subtitle2"
+  },
+  "onboardingTitle3": "Track order status",
+  "@onboardingTitle3": {
+    "description": "key: onboarding.title3"
+  },
+  "onboardingSubtitle3": "Update the order status from start to finish and keep customers in the loop.",
+  "@onboardingSubtitle3": {
+    "description": "key: onboarding.subtitle3"
+  },
+  "onboardingNext": "Next",
+  "@onboardingNext": {
+    "description": "key: onboarding.next"
+  },
+  "onboardingSkip": "Skip",
+  "@onboardingSkip": {
+    "description": "key: onboarding.skip"
+  },
+  "onboardingLogin": "Sign In",
+  "@onboardingLogin": {
+    "description": "key: onboarding.login"
+  },
+  "verifyTitle": "Confirm Sign In",
+  "@verifyTitle": {
+    "description": "key: verify.title"
+  },
+  "verifySubtitle": "Enter the 6-digit verification code to sign in to your account",
+  "@verifySubtitle": {
+    "description": "key: verify.subtitle"
+  },
+  "verifyIncompleteCode": "Please enter the full code",
+  "@verifyIncompleteCode": {
+    "description": "key: verify.incompleteCode"
+  },
+  "verifyInvalidCode": "Invalid code, please try again",
+  "@verifyInvalidCode": {
+    "description": "key: verify.invalidCode"
+  },
+  "verifyVerify": "Confirm Code",
+  "@verifyVerify": {
+    "description": "key: verify.verify"
+  },
+  "verifyResendPrompt": "Didn''t get the code?",
+  "@verifyResendPrompt": {
+    "description": "key: verify.resendPrompt"
+  },
+  "verifyResendCode": "Resend",
+  "@verifyResendCode": {
+    "description": "key: verify.resendCode"
+  },
+  "verifyResendIn": "You can resend in {seconds} seconds",
+  "@verifyResendIn": {
+    "description": "key: verify.resendIn",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyCodeResent": "Code resent successfully",
+  "@verifyCodeResent": {
+    "description": "key: verify.codeResent"
+  },
+  "verifyResendFailed": "Failed to resend code, please try again",
+  "@verifyResendFailed": {
+    "description": "key: verify.resendFailed"
+  },
+  "verifySuccessTitle": "Verified Successfully",
+  "@verifySuccessTitle": {
+    "description": "key: verify.successTitle"
+  },
+  "verifySuccessSubtitle": "Setting up your account...",
+  "@verifySuccessSubtitle": {
+    "description": "key: verify.successSubtitle"
+  },
+  "homeTitle": "Pic Color",
+  "@homeTitle": {
+    "description": "key: home.title"
+  },
+  "formRequired": "This field is required",
+  "@formRequired": {
+    "description": "key: form.required"
+  },
+  "formSelect": "Select",
+  "@formSelect": {
+    "description": "key: form.select"
+  },
+  "formSelectDate": "Select date",
+  "@formSelectDate": {
+    "description": "key: form.selectDate"
+  },
+  "formSelectLocation": "Select location",
+  "@formSelectLocation": {
+    "description": "key: form.selectLocation"
+  },
+  "formUseCurrentLocation": "Use my current location",
+  "@formUseCurrentLocation": {
+    "description": "key: form.useCurrentLocation"
+  },
+  "formChooseImage": "Choose image",
+  "@formChooseImage": {
+    "description": "key: form.chooseImage"
+  },
+  "formChooseFile": "Choose file",
+  "@formChooseFile": {
+    "description": "key: form.chooseFile"
+  },
+  "formCamera": "Camera",
+  "@formCamera": {
+    "description": "key: form.camera"
+  },
+  "formGallery": "Gallery",
+  "@formGallery": {
+    "description": "key: form.gallery"
+  },
+  "formRemove": "Remove",
+  "@formRemove": {
+    "description": "key: form.remove"
+  },
+  "formSearch": "Search",
+  "@formSearch": {
+    "description": "key: form.search"
+  },
+  "formShowPassword": "Show password",
+  "@formShowPassword": {
+    "description": "key: form.showPassword"
+  },
+  "formHidePassword": "Hide password",
+  "@formHidePassword": {
+    "description": "key: form.hidePassword"
+  },
+  "formChange": "Change",
+  "@formChange": {
+    "description": "key: form.change"
+  },
+  "settingsThemeLight": "Light",
+  "@settingsThemeLight": {
+    "description": "key: settings.themeLight"
+  },
+  "settingsThemeDark": "Dark",
+  "@settingsThemeDark": {
+    "description": "key: settings.themeDark"
+  },
+  "settingsThemeSystem": "System default",
+  "@settingsThemeSystem": {
+    "description": "key: settings.themeSystem"
+  },
+  "errorsPlatform": "Something went wrong on the device, please try again",
+  "@errorsPlatform": {
+    "description": "key: errors.platform"
+  },
+  "errorsPermissionDenied": "Permission was not granted",
+  "@errorsPermissionDenied": {
+    "description": "key: errors.permissionDenied"
+  },
+  "errorsNotRunning": "The floating bubble is not running",
+  "@errorsNotRunning": {
+    "description": "key: errors.notRunning"
+  },
+  "errorsCaptureFailed": "Couldn''t capture the screen, please try again",
+  "@errorsCaptureFailed": {
+    "description": "key: errors.captureFailed"
+  },
+  "errorsServiceDisabled": "Element inspection is turned off in Accessibility settings",
+  "@errorsServiceDisabled": {
+    "description": "key: errors.serviceDisabled"
+  },
+  "permissionsTitle": "Welcome to Pic Color",
+  "@permissionsTitle": {
+    "description": "key: permissions.title"
+  },
+  "overlayBubbleTitle": "Bubble",
+  "@overlayBubbleTitle": {
+    "description": "key: overlay_bubble.title"
+  },
+  "inspectorTitle": "Frozen screen",
+  "@inspectorTitle": {
+    "description": "key: inspector.title"
+  },
+  "homeBubbleRunning": "The bubble is on",
+  "@homeBubbleRunning": {
+    "description": "key: home.bubbleRunning"
+  },
+  "homeBubbleStopped": "The bubble is off",
+  "@homeBubbleStopped": {
+    "description": "key: home.bubbleStopped"
+  },
+  "homeBubbleStarting": "Starting the bubble…",
+  "@homeBubbleStarting": {
+    "description": "key: home.bubbleStarting"
+  },
+  "homeBubbleHint": "Tap it in any app to read its colors",
+  "@homeBubbleHint": {
+    "description": "key: home.bubbleHint"
+  },
+  "homeBubbleReady": "Ready",
+  "@homeBubbleReady": {
+    "description": "key: home.bubbleReady"
+  },
+  "homeRecentTitle": "Latest colors",
+  "@homeRecentTitle": {
+    "description": "key: home.recentTitle"
+  },
+  "homeRecentEmpty": "Colors you pick will show up here",
+  "@homeRecentEmpty": {
+    "description": "key: home.recentEmpty"
+  },
+  "homeMissingPermission": "A required permission is off",
+  "@homeMissingPermission": {
+    "description": "key: home.missingPermission"
+  },
+  "overlayBubbleBlockedTitle": "This screen came out black",
+  "@overlayBubbleBlockedTitle": {
+    "description": "key: overlay_bubble.blockedTitle"
+  },
+  "overlayBubbleBlockedMessage": "Either this app blocks screen capture (banks, streaming), or only one app was shared when you allowed capture. Stop and start the bubble, then choose the entire screen.",
+  "@overlayBubbleBlockedMessage": {
+    "description": "key: overlay_bubble.blockedMessage"
+  },
+  "overlayBubbleConsentTitle": "Screen capture is needed",
+  "@overlayBubbleConsentTitle": {
+    "description": "key: overlay_bubble.consentTitle"
+  },
+  "overlayBubbleConsentMessage": "Pic Color reads colors from one still picture of your screen. Nothing leaves your phone.",
+  "@overlayBubbleConsentMessage": {
+    "description": "key: overlay_bubble.consentMessage"
+  },
+  "overlayBubbleFailedTitle": "Couldn''t read the screen",
+  "@overlayBubbleFailedTitle": {
+    "description": "key: overlay_bubble.failedTitle"
+  },
+  "overlayBubbleTryAgain": "Try again",
+  "@overlayBubbleTryAgain": {
+    "description": "key: overlay_bubble.tryAgain"
+  },
+  "overlayBubbleClose": "Close",
+  "@overlayBubbleClose": {
+    "description": "key: overlay_bubble.close"
+  },
+  "inspectorFrozen": "Frozen",
+  "@inspectorFrozen": {
+    "description": "key: inspector.frozen"
+  },
+  "inspectorCaptureAgain": "Capture again",
+  "@inspectorCaptureAgain": {
+    "description": "key: inspector.captureAgain"
+  },
+  "inspectorClose": "Close",
+  "@inspectorClose": {
+    "description": "key: inspector.close"
+  },
+  "inspectorModePicker": "Picker",
+  "@inspectorModePicker": {
+    "description": "key: inspector.modePicker"
+  },
+  "inspectorModePalette": "Palette",
+  "@inspectorModePalette": {
+    "description": "key: inspector.modePalette"
+  },
+  "inspectorModePins": "Pins",
+  "@inspectorModePins": {
+    "description": "key: inspector.modePins"
+  },
+  "permissionsSubtitle": "A few permissions let the bubble work over any app and read its colors.",
+  "@permissionsSubtitle": {
+    "description": "key: permissions.subtitle"
+  },
+  "permissionsOverlayTitle": "Display over other apps",
+  "@permissionsOverlayTitle": {
+    "description": "key: permissions.overlayTitle"
+  },
+  "permissionsOverlayReason": "So the bubble can float over any app",
+  "@permissionsOverlayReason": {
+    "description": "key: permissions.overlayReason"
+  },
+  "permissionsNotificationsTitle": "Notifications",
+  "@permissionsNotificationsTitle": {
+    "description": "key: permissions.notificationsTitle"
+  },
+  "permissionsNotificationsReason": "The ongoing notification keeps the bubble running",
+  "@permissionsNotificationsReason": {
+    "description": "key: permissions.notificationsReason"
+  },
+  "permissionsUsageTitle": "App name (optional)",
+  "@permissionsUsageTitle": {
+    "description": "key: permissions.usageTitle"
+  },
+  "permissionsUsageReason": "So we know which app each color came from",
+  "@permissionsUsageReason": {
+    "description": "key: permissions.usageReason"
+  },
+  "permissionsCaptureNote": "Screen capture is asked the first time you tap the bubble in each session.",
+  "@permissionsCaptureNote": {
+    "description": "key: permissions.captureNote"
+  },
+  "permissionsPrivacy": "Everything is processed on your phone. No picture ever leaves it.",
+  "@permissionsPrivacy": {
+    "description": "key: permissions.privacy"
+  },
+  "permissionsAllow": "Allow",
+  "@permissionsAllow": {
+    "description": "key: permissions.allow"
+  },
+  "permissionsStart": "Start",
+  "@permissionsStart": {
+    "description": "key: permissions.start"
+  },
+  "permissionsStartHint": "Allow the required permissions to continue",
+  "@permissionsStartHint": {
+    "description": "key: permissions.startHint"
+  },
+  "permissionsGranted": "Allowed",
+  "@permissionsGranted": {
+    "description": "key: permissions.granted"
+  },
+  "permissionsLoadFailed": "Could not read the permissions. Try again.",
+  "@permissionsLoadFailed": {
+    "description": "key: permissions.loadFailed"
+  },
+  "pickerCopy": "Copy",
+  "@pickerCopy": {
+    "description": "key: picker.copy"
+  },
+  "pickerCopied": "Copied",
+  "@pickerCopied": {
+    "description": "key: picker.copied"
+  },
+  "pickerFormatHint": "Tap the value to change the format",
+  "@pickerFormatHint": {
+    "description": "key: picker.formatHint"
+  },
+  "pickerContrast": "Contrast",
+  "@pickerContrast": {
+    "description": "key: picker.contrast"
+  },
+  "pickerOnWhite": "White",
+  "@pickerOnWhite": {
+    "description": "key: picker.onWhite"
+  },
+  "pickerOnBlack": "Black",
+  "@pickerOnBlack": {
+    "description": "key: picker.onBlack"
+  },
+  "pickerNudgeUp": "One pixel up",
+  "@pickerNudgeUp": {
+    "description": "key: picker.nudgeUp"
+  },
+  "pickerNudgeDown": "One pixel down",
+  "@pickerNudgeDown": {
+    "description": "key: picker.nudgeDown"
+  },
+  "pickerNudgeLeft": "One pixel left",
+  "@pickerNudgeLeft": {
+    "description": "key: picker.nudgeLeft"
+  },
+  "pickerNudgeRight": "One pixel right",
+  "@pickerNudgeRight": {
+    "description": "key: picker.nudgeRight"
+  },
+  "pickerPosition": "Pixel {x}, {y}",
+  "@pickerPosition": {
+    "description": "key: picker.position",
+    "placeholders": {
+      "x": {
+        "type": "int"
+      },
+      "y": {
+        "type": "int"
+      }
+    }
+  },
+  "pickerSave": "Save to library",
+  "@pickerSave": {
+    "description": "key: picker.save"
+  },
+  "pickerSaved": "Saved to library",
+  "@pickerSaved": {
+    "description": "key: picker.saved"
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "key: nav.home"
+  },
+  "navLibrary": "Library",
+  "@navLibrary": {
+    "description": "key: nav.library"
+  },
+  "navSettings": "Settings",
+  "@navSettings": {
+    "description": "key: nav.settings"
+  },
+  "homeViewAll": "View all",
+  "@homeViewAll": {
+    "description": "key: home.viewAll"
+  },
+  "libraryTitle": "Library",
+  "@libraryTitle": {
+    "description": "key: library.title"
+  },
+  "libraryAll": "All",
+  "@libraryAll": {
+    "description": "key: library.all"
+  },
+  "libraryFavorites": "Favorites",
+  "@libraryFavorites": {
+    "description": "key: library.favorites"
+  },
+  "libraryPalettes": "Palettes",
+  "@libraryPalettes": {
+    "description": "key: library.palettes"
+  },
+  "libraryHistory": "History",
+  "@libraryHistory": {
+    "description": "key: library.history"
+  },
+  "librarySearchHint": "Search by code, app or note",
+  "@librarySearchHint": {
+    "description": "key: library.searchHint"
+  },
+  "librarySearch": "Search",
+  "@librarySearch": {
+    "description": "key: library.search"
+  },
+  "libraryGroupByApp": "By app",
+  "@libraryGroupByApp": {
+    "description": "key: library.groupByApp"
+  },
+  "libraryGroupByDate": "By date",
+  "@libraryGroupByDate": {
+    "description": "key: library.groupByDate"
+  },
+  "libraryUnknownApp": "Unknown",
+  "@libraryUnknownApp": {
+    "description": "key: library.unknownApp"
+  },
+  "libraryEmptyTitle": "No saved colors yet",
+  "@libraryEmptyTitle": {
+    "description": "key: library.emptyTitle"
+  },
+  "libraryEmptyMessage": "Tap the bubble over any app and save a color from the inspector.",
+  "@libraryEmptyMessage": {
+    "description": "key: library.emptyMessage"
+  },
+  "librarySearchEmpty": "No colors match this search",
+  "@librarySearchEmpty": {
+    "description": "key: library.searchEmpty"
+  },
+  "libraryFavoritesEmpty": "No favorite colors yet",
+  "@libraryFavoritesEmpty": {
+    "description": "key: library.favoritesEmpty"
+  },
+  "libraryHistoryEmptyTitle": "History is empty",
+  "@libraryHistoryEmptyTitle": {
+    "description": "key: library.historyEmptyTitle"
+  },
+  "libraryHistoryEmptyMessage": "Your last 50 picked colors show here, saved or not.",
+  "@libraryHistoryEmptyMessage": {
+    "description": "key: library.historyEmptyMessage"
+  },
+  "libraryPalettesEmptyTitle": "No saved palettes yet",
+  "@libraryPalettesEmptyTitle": {
+    "description": "key: library.palettesEmptyTitle"
+  },
+  "libraryPalettesEmptyMessage": "Open palette mode in the inspector to save all the screen colors at once.",
+  "@libraryPalettesEmptyMessage": {
+    "description": "key: library.palettesEmptyMessage"
+  },
+  "libraryCopy": "Copy",
+  "@libraryCopy": {
+    "description": "key: library.copy"
+  },
+  "libraryCopied": "Copied",
+  "@libraryCopied": {
+    "description": "key: library.copied"
+  },
+  "libraryShare": "Share",
+  "@libraryShare": {
+    "description": "key: library.share"
+  },
+  "libraryEditNote": "Edit note",
+  "@libraryEditNote": {
+    "description": "key: library.editNote"
+  },
+  "libraryNoteHint": "Write a note",
+  "@libraryNoteHint": {
+    "description": "key: library.noteHint"
+  },
+  "librarySaveNote": "Save",
+  "@librarySaveNote": {
+    "description": "key: library.saveNote"
+  },
+  "libraryCancel": "Cancel",
+  "@libraryCancel": {
+    "description": "key: library.cancel"
+  },
+  "libraryDelete": "Delete",
+  "@libraryDelete": {
+    "description": "key: library.delete"
+  },
+  "libraryDeleted": "Color deleted",
+  "@libraryDeleted": {
+    "description": "key: library.deleted"
+  },
+  "libraryUndo": "Undo",
+  "@libraryUndo": {
+    "description": "key: library.undo"
+  },
+  "libraryFavorite": "Add to favorites",
+  "@libraryFavorite": {
+    "description": "key: library.favorite"
+  },
+  "libraryUnfavorite": "Remove from favorites",
+  "@libraryUnfavorite": {
+    "description": "key: library.unfavorite"
+  },
+  "librarySaveFromHistory": "Save to library",
+  "@librarySaveFromHistory": {
+    "description": "key: library.saveFromHistory"
+  },
+  "librarySavedFromHistory": "Saved to library",
+  "@librarySavedFromHistory": {
+    "description": "key: library.savedFromHistory"
+  },
+  "libraryActionFailed": "That did not work. Try again.",
+  "@libraryActionFailed": {
+    "description": "key: library.actionFailed"
+  },
+  "paletteTitle": "Screen palette",
+  "@paletteTitle": {
+    "description": "key: palette.title"
+  },
+  "paletteCount": "{count} colors",
+  "@paletteCount": {
+    "description": "key: palette.count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paletteSave": "Save palette",
+  "@paletteSave": {
+    "description": "key: palette.save"
+  },
+  "paletteSaved": "Palette saved",
+  "@paletteSaved": {
+    "description": "key: palette.saved"
+  },
+  "paletteLoading": "Finding the screen colors",
+  "@paletteLoading": {
+    "description": "key: palette.loading"
+  },
+  "paletteFailed": "Could not find the colors. Capture again.",
+  "@paletteFailed": {
+    "description": "key: palette.failed"
+  },
+  "paletteSaveSwatch": "Save this color",
+  "@paletteSaveSwatch": {
+    "description": "key: palette.saveSwatch"
+  },
+  "paletteSwatchSaved": "Saved",
+  "@paletteSwatchSaved": {
+    "description": "key: palette.swatchSaved"
+  },
+  "libraryPaletteSubtitle": "{app}, {count} colors",
+  "@libraryPaletteSubtitle": {
+    "description": "key: library.paletteSubtitle",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryPaletteDeleted": "Palette deleted",
+  "@libraryPaletteDeleted": {
+    "description": "key: library.paletteDeleted"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "key: settings.title"
+  },
+  "settingsFormatSection": "Copy format",
+  "@settingsFormatSection": {
+    "description": "key: settings.formatSection"
+  },
+  "settingsBubbleSection": "Bubble",
+  "@settingsBubbleSection": {
+    "description": "key: settings.bubbleSection"
+  },
+  "settingsBubbleSize": "Bubble size",
+  "@settingsBubbleSize": {
+    "description": "key: settings.bubbleSize"
+  },
+  "settingsBubbleSmall": "Small",
+  "@settingsBubbleSmall": {
+    "description": "key: settings.bubbleSmall"
+  },
+  "settingsBubbleMedium": "Medium",
+  "@settingsBubbleMedium": {
+    "description": "key: settings.bubbleMedium"
+  },
+  "settingsBubbleLarge": "Large",
+  "@settingsBubbleLarge": {
+    "description": "key: settings.bubbleLarge"
+  },
+  "settingsHaptics": "Light haptics",
+  "@settingsHaptics": {
+    "description": "key: settings.haptics"
+  },
+  "settingsHapticsHint": "A small buzz when you save or copy",
+  "@settingsHapticsHint": {
+    "description": "key: settings.hapticsHint"
+  },
+  "settingsReopenLastMode": "Reopen the last mode",
+  "@settingsReopenLastMode": {
+    "description": "key: settings.reopenLastMode"
+  },
+  "settingsReopenLastModeHint": "The inspector opens on the mode you used last",
+  "@settingsReopenLastModeHint": {
+    "description": "key: settings.reopenLastModeHint"
+  },
+  "settingsPaletteSection": "Palette",
+  "@settingsPaletteSection": {
+    "description": "key: settings.paletteSection"
+  },
+  "settingsPaletteSize": "Palette colors",
+  "@settingsPaletteSize": {
+    "description": "key: settings.paletteSize"
+  },
+  "settingsPaletteSizeValue": "{count} colors",
+  "@settingsPaletteSizeValue": {
+    "description": "key: settings.paletteSizeValue",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsLanguageSection": "Language",
+  "@settingsLanguageSection": {
+    "description": "key: settings.languageSection"
+  },
+  "settingsPrivacySection": "Privacy",
+  "@settingsPrivacySection": {
+    "description": "key: settings.privacySection"
+  },
+  "settingsClearHistory": "Clear history",
+  "@settingsClearHistory": {
+    "description": "key: settings.clearHistory"
+  },
+  "settingsClearHistoryHint": "The last 50 picks; saved colors stay",
+  "@settingsClearHistoryHint": {
+    "description": "key: settings.clearHistoryHint"
+  },
+  "settingsHistoryCleared": "History cleared",
+  "@settingsHistoryCleared": {
+    "description": "key: settings.historyCleared"
+  },
+  "settingsAboutSection": "About",
+  "@settingsAboutSection": {
+    "description": "key: settings.aboutSection"
+  },
+  "settingsVersion": "Version {version}",
+  "@settingsVersion": {
+    "description": "key: settings.version",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPrivacyNote": "Everything is processed on your phone, and no image ever leaves it.",
+  "@settingsPrivacyNote": {
+    "description": "key: settings.privacyNote"
+  },
+  "settingsSaveFailed": "Could not save this setting. Try again.",
+  "@settingsSaveFailed": {
+    "description": "key: settings.saveFailed"
+  },
+  "paletteShowAll": "All colors",
+  "@paletteShowAll": {
+    "description": "key: palette.showAll"
+  },
+  "paletteShowTop": "Top {count}",
+  "@paletteShowTop": {
+    "description": "key: palette.showTop",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pinsLoading": "Placing the pins",
+  "@pinsLoading": {
+    "description": "key: pins.loading"
+  },
+  "pinsFailed": "Could not find the colors. Capture again.",
+  "@pinsFailed": {
+    "description": "key: pins.failed"
+  },
+  "pinsEmpty": "No clear colors to pin",
+  "@pinsEmpty": {
+    "description": "key: pins.empty"
+  },
+  "pinsHint": "Tap a pin to light up its color, long press to copy it",
+  "@pinsHint": {
+    "description": "key: pins.hint"
+  },
+  "pinCopied": "Copied",
+  "@pinCopied": {
+    "description": "key: pin.copied"
+  },
+  "highlightThreshold": "Sensitivity",
+  "@highlightThreshold": {
+    "description": "key: highlight.threshold"
+  },
+  "highlightLit": "{percent} of the screen lit",
+  "@highlightLit": {
+    "description": "key: highlight.lit",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "highlightOff": "Turn off the highlight",
+  "@highlightOff": {
+    "description": "key: highlight.off"
+  },
+  "highlightLoading": "Lighting up the color",
+  "@highlightLoading": {
+    "description": "key: highlight.loading"
+  },
+  "paletteHighlight": "Light up this color on the screen",
+  "@paletteHighlight": {
+    "description": "key: palette.highlight"
+  },
+  "contrastOpen": "Check contrast",
+  "@contrastOpen": {
+    "description": "key: contrast.open"
+  },
+  "contrastTitle": "Contrast check",
+  "@contrastTitle": {
+    "description": "key: contrast.title"
+  },
+  "contrastText": "Text",
+  "@contrastText": {
+    "description": "key: contrast.text"
+  },
+  "contrastBackground": "Background",
+  "@contrastBackground": {
+    "description": "key: contrast.background"
+  },
+  "contrastBackgroundHint": "Move the eyedropper onto the background",
+  "@contrastBackgroundHint": {
+    "description": "key: contrast.backgroundHint"
+  },
+  "contrastAaNormal": "AA normal text",
+  "@contrastAaNormal": {
+    "description": "key: contrast.aaNormal"
+  },
+  "contrastAaLarge": "AA large text",
+  "@contrastAaLarge": {
+    "description": "key: contrast.aaLarge"
+  },
+  "contrastAaaNormal": "AAA normal text",
+  "@contrastAaaNormal": {
+    "description": "key: contrast.aaaNormal"
+  },
+  "contrastAaaLarge": "AAA large text",
+  "@contrastAaaLarge": {
+    "description": "key: contrast.aaaLarge"
+  },
+  "contrastUi": "UI components",
+  "@contrastUi": {
+    "description": "key: contrast.ui"
+  },
+  "contrastPass": "Pass",
+  "@contrastPass": {
+    "description": "key: contrast.pass"
+  },
+  "contrastFail": "Fail",
+  "@contrastFail": {
+    "description": "key: contrast.fail"
+  },
+  "contrastPreview": "Sample text in these colors",
+  "@contrastPreview": {
+    "description": "key: contrast.preview"
+  },
+  "contrastSuggestion": "Nearest text color that passes AA",
+  "@contrastSuggestion": {
+    "description": "key: contrast.suggestion"
+  },
+  "contrastNoSuggestion": "No shade of this color passes on this background",
+  "@contrastNoSuggestion": {
+    "description": "key: contrast.noSuggestion"
+  },
+  "contrastUseCurrent": "Use the color under the eyedropper as text",
+  "@contrastUseCurrent": {
+    "description": "key: contrast.useCurrent"
+  },
+  "contrastClose": "Close the check",
+  "@contrastClose": {
+    "description": "key: contrast.close"
+  },
+  "detailsTitle": "Color details",
+  "@detailsTitle": {
+    "description": "key: details.title"
+  },
+  "detailsOpen": "Details",
+  "@detailsOpen": {
+    "description": "key: details.open"
+  },
+  "detailsFormats": "Formats",
+  "@detailsFormats": {
+    "description": "key: details.formats"
+  },
+  "detailsNames": "Name",
+  "@detailsNames": {
+    "description": "key: details.names"
+  },
+  "detailsDescribed": "{tone} {hue}",
+  "@detailsDescribed": {
+    "description": "key: details.described",
+    "placeholders": {
+      "hue": {
+        "type": "String"
+      },
+      "tone": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsCssName": "CSS name",
+  "@detailsCssName": {
+    "description": "key: details.cssName"
+  },
+  "detailsMaterial": "Nearest Material color",
+  "@detailsMaterial": {
+    "description": "key: details.material"
+  },
+  "detailsTailwind": "Nearest Tailwind color",
+  "@detailsTailwind": {
+    "description": "key: details.tailwind"
+  },
+  "detailsShades": "Shades",
+  "@detailsShades": {
+    "description": "key: details.shades"
+  },
+  "detailsHarmonies": "Matching colors",
+  "@detailsHarmonies": {
+    "description": "key: details.harmonies"
+  },
+  "detailsComplementary": "Complementary",
+  "@detailsComplementary": {
+    "description": "key: details.complementary"
+  },
+  "detailsTriadic": "Triadic",
+  "@detailsTriadic": {
+    "description": "key: details.triadic"
+  },
+  "detailsAnalogous": "Analogous",
+  "@detailsAnalogous": {
+    "description": "key: details.analogous"
+  },
+  "detailsCompare": "Compare with another color",
+  "@detailsCompare": {
+    "description": "key: details.compare"
+  },
+  "detailsCompareHint": "Type a HEX code or pick a saved color",
+  "@detailsCompareHint": {
+    "description": "key: details.compareHint"
+  },
+  "detailsCompareInvalid": "That code is not valid",
+  "@detailsCompareInvalid": {
+    "description": "key: details.compareInvalid"
+  },
+  "detailsSame": "Same to the eye",
+  "@detailsSame": {
+    "description": "key: details.same"
+  },
+  "detailsClose": "Close",
+  "@detailsClose": {
+    "description": "key: details.close"
+  },
+  "detailsDifferent": "Different",
+  "@detailsDifferent": {
+    "description": "key: details.different"
+  },
+  "detailsDeltaE": "ΔE {value}",
+  "@detailsDeltaE": {
+    "description": "key: details.deltaE",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsSeed": "Material 3 theme from it",
+  "@detailsSeed": {
+    "description": "key: details.seed"
+  },
+  "detailsSeedLight": "Light",
+  "@detailsSeedLight": {
+    "description": "key: details.seedLight"
+  },
+  "detailsSeedDark": "Dark",
+  "@detailsSeedDark": {
+    "description": "key: details.seedDark"
+  },
+  "detailsSeedExport": "Export the theme",
+  "@detailsSeedExport": {
+    "description": "key: details.seedExport"
+  },
+  "detailsCopied": "Copied: {value}",
+  "@detailsCopied": {
+    "description": "key: details.copied",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsTapToCopy": "Tap any color or code to copy it",
+  "@detailsTapToCopy": {
+    "description": "key: details.tapToCopy"
+  },
+  "colorHueRed": "red",
+  "@colorHueRed": {
+    "description": "key: color.hueRed"
+  },
+  "colorHueOrange": "orange",
+  "@colorHueOrange": {
+    "description": "key: color.hueOrange"
+  },
+  "colorHueYellow": "yellow",
+  "@colorHueYellow": {
+    "description": "key: color.hueYellow"
+  },
+  "colorHueLime": "lime",
+  "@colorHueLime": {
+    "description": "key: color.hueLime"
+  },
+  "colorHueGreen": "green",
+  "@colorHueGreen": {
+    "description": "key: color.hueGreen"
+  },
+  "colorHueTeal": "teal",
+  "@colorHueTeal": {
+    "description": "key: color.hueTeal"
+  },
+  "colorHueCyan": "cyan",
+  "@colorHueCyan": {
+    "description": "key: color.hueCyan"
+  },
+  "colorHueBlue": "blue",
+  "@colorHueBlue": {
+    "description": "key: color.hueBlue"
+  },
+  "colorHueIndigo": "indigo",
+  "@colorHueIndigo": {
+    "description": "key: color.hueIndigo"
+  },
+  "colorHuePurple": "purple",
+  "@colorHuePurple": {
+    "description": "key: color.huePurple"
+  },
+  "colorHuePink": "pink",
+  "@colorHuePink": {
+    "description": "key: color.huePink"
+  },
+  "colorHueBrown": "brown",
+  "@colorHueBrown": {
+    "description": "key: color.hueBrown"
+  },
+  "colorHueGray": "gray",
+  "@colorHueGray": {
+    "description": "key: color.hueGray"
+  },
+  "colorHueBlack": "black",
+  "@colorHueBlack": {
+    "description": "key: color.hueBlack"
+  },
+  "colorHueWhite": "white",
+  "@colorHueWhite": {
+    "description": "key: color.hueWhite"
+  },
+  "colorToneLight": "light",
+  "@colorToneLight": {
+    "description": "key: color.toneLight"
+  },
+  "colorToneDark": "dark",
+  "@colorToneDark": {
+    "description": "key: color.toneDark"
+  },
+  "colorTonePale": "muted",
+  "@colorTonePale": {
+    "description": "key: color.tonePale"
+  },
+  "colorToneDeep": "deep",
+  "@colorToneDeep": {
+    "description": "key: color.toneDeep"
+  },
+  "exportTitle": "Export",
+  "@exportTitle": {
+    "description": "key: export.title"
+  },
+  "exportOpen": "Export",
+  "@exportOpen": {
+    "description": "key: export.open"
+  },
+  "exportRoles": "Roles",
+  "@exportRoles": {
+    "description": "key: export.roles"
+  },
+  "exportRolesHint": "Tap a color to change its role",
+  "@exportRolesHint": {
+    "description": "key: export.rolesHint"
+  },
+  "exportNoRole": "No role",
+  "@exportNoRole": {
+    "description": "key: export.noRole"
+  },
+  "exportFormat": "Format",
+  "@exportFormat": {
+    "description": "key: export.format"
+  },
+  "exportImage": "PNG image",
+  "@exportImage": {
+    "description": "key: export.image"
+  },
+  "exportCopy": "Copy",
+  "@exportCopy": {
+    "description": "key: export.copy"
+  },
+  "exportShare": "Share",
+  "@exportShare": {
+    "description": "key: export.share"
+  },
+  "exportCopied": "Code copied",
+  "@exportCopied": {
+    "description": "key: export.copied"
+  },
+  "exportFailed": "Could not export, try again",
+  "@exportFailed": {
+    "description": "key: export.failed"
+  },
+  "exportMissing": "This palette no longer exists",
+  "@exportMissing": {
+    "description": "key: export.missing"
+  },
+  "exportSeedName": "Theme from {value}",
+  "@exportSeedName": {
+    "description": "key: export.seedName",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "collectionsTitle": "Collections",
+  "@collectionsTitle": {
+    "description": "key: collections.title"
+  },
+  "collectionsEmpty": "No collections yet",
+  "@collectionsEmpty": {
+    "description": "key: collections.empty"
+  },
+  "collectionsEmptyHint": "Create one, then add colors from the library",
+  "@collectionsEmptyHint": {
+    "description": "key: collections.emptyHint"
+  },
+  "collectionsNew": "New collection",
+  "@collectionsNew": {
+    "description": "key: collections.new"
+  },
+  "collectionsName": "Collection name",
+  "@collectionsName": {
+    "description": "key: collections.name"
+  },
+  "collectionsRename": "Rename",
+  "@collectionsRename": {
+    "description": "key: collections.rename"
+  },
+  "collectionsDelete": "Delete collection",
+  "@collectionsDelete": {
+    "description": "key: collections.delete"
+  },
+  "collectionsDeleteConfirm": "Delete {name}? The colors stay in the library.",
+  "@collectionsDeleteConfirm": {
+    "description": "key: collections.deleteConfirm",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "collectionsCount": "{count, plural, =0{Empty} =1{1 color} other{{count} colors}}",
+  "@collectionsCount": {
+    "description": "key: collections.count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "collectionsSave": "Save",
+  "@collectionsSave": {
+    "description": "key: collections.save"
+  },
+  "collectionsCancel": "Cancel",
+  "@collectionsCancel": {
+    "description": "key: collections.cancel"
+  },
+  "collectionsCreate": "Create",
+  "@collectionsCreate": {
+    "description": "key: collections.create"
+  },
+  "collectionsDragHint": "Drag a collection to reorder",
+  "@collectionsDragHint": {
+    "description": "key: collections.dragHint"
+  },
+  "collectionsColorsEmpty": "This collection is empty",
+  "@collectionsColorsEmpty": {
+    "description": "key: collections.colorsEmpty"
+  },
+  "collectionsColorsEmptyHint": "In the library, tap a color and choose Add to collection",
+  "@collectionsColorsEmptyHint": {
+    "description": "key: collections.colorsEmptyHint"
+  },
+  "collectionsRemove": "Remove from collection",
+  "@collectionsRemove": {
+    "description": "key: collections.remove"
+  },
+  "collectionsAddTo": "Add to collection",
+  "@collectionsAddTo": {
+    "description": "key: collections.addTo"
+  },
+  "collectionsPickerTitle": "Choose collections",
+  "@collectionsPickerTitle": {
+    "description": "key: collections.pickerTitle"
+  },
+  "collectionsSaved": "Saved",
+  "@collectionsSaved": {
+    "description": "key: collections.saved"
+  },
+  "collectionsFailed": "Something went wrong, try again",
+  "@collectionsFailed": {
+    "description": "key: collections.failed"
+  },
+  "inspectorModeTools": "Tools",
+  "@inspectorModeTools": {
+    "description": "key: inspector.modeTools"
+  },
+  "toolsGradient": "Gradient",
+  "@toolsGradient": {
+    "description": "key: tools.gradient"
+  },
+  "toolsRuler": "Ruler",
+  "@toolsRuler": {
+    "description": "key: tools.ruler"
+  },
+  "toolsGrid": "Grid",
+  "@toolsGrid": {
+    "description": "key: tools.grid"
+  },
+  "toolsGradientHint": "Drag a line across the gradient, end to end",
+  "@toolsGradientHint": {
+    "description": "key: tools.gradientHint"
+  },
+  "toolsGradientSolid": "This is one color, not a gradient",
+  "@toolsGradientSolid": {
+    "description": "key: tools.gradientSolid"
+  },
+  "toolsWorking": "Working...",
+  "@toolsWorking": {
+    "description": "key: tools.working"
+  },
+  "toolsCopyFlutter": "Copy Flutter",
+  "@toolsCopyFlutter": {
+    "description": "key: tools.copyFlutter"
+  },
+  "toolsCopyCss": "Copy CSS",
+  "@toolsCopyCss": {
+    "description": "key: tools.copyCss"
+  },
+  "toolsCopied": "Code copied",
+  "@toolsCopied": {
+    "description": "key: tools.copied"
+  },
+  "toolsRulerHint": "Tap two elements to measure between them, or drag a free line",
+  "@toolsRulerHint": {
+    "description": "key: tools.rulerHint"
+  },
+  "toolsElement": "Element {index}: {size}",
+  "@toolsElement": {
+    "description": "key: tools.element",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "toolsGap": "Gap: horizontal {horizontal} · vertical {vertical}",
+  "@toolsGap": {
+    "description": "key: tools.gap",
+    "placeholders": {
+      "horizontal": {
+        "type": "String"
+      },
+      "vertical": {
+        "type": "String"
+      }
+    }
+  },
+  "toolsLine": "Line: {length} ({dx} across · {dy} down)",
+  "@toolsLine": {
+    "description": "key: tools.line",
+    "placeholders": {
+      "length": {
+        "type": "String"
+      },
+      "dx": {
+        "type": "String"
+      },
+      "dy": {
+        "type": "String"
+      }
+    }
+  },
+  "toolsGridSize": "Size",
+  "@toolsGridSize": {
+    "description": "key: tools.gridSize"
+  },
+  "toolsGridOpacity": "Opacity",
+  "@toolsGridOpacity": {
+    "description": "key: tools.gridOpacity"
+  },
+  "toolsVision": "Vision",
+  "@toolsVision": {
+    "description": "key: tools.vision"
+  },
+  "toolsVisionHint": "Tap any color to see it before and after",
+  "@toolsVisionHint": {
+    "description": "key: tools.visionHint"
+  },
+  "toolsVisionProbe": "{before} → {after}",
+  "@toolsVisionProbe": {
+    "description": "key: tools.visionProbe",
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "visionProtanopia": "Protanopia",
+  "@visionProtanopia": {
+    "description": "key: vision.protanopia"
+  },
+  "visionDeuteranopia": "Deuteranopia",
+  "@visionDeuteranopia": {
+    "description": "key: vision.deuteranopia"
+  },
+  "visionTritanopia": "Tritanopia",
+  "@visionTritanopia": {
+    "description": "key: vision.tritanopia"
+  },
+  "visionAchromatopsia": "Achromatopsia",
+  "@visionAchromatopsia": {
+    "description": "key: vision.achromatopsia"
+  },
+  "exportDark": "Dark version",
+  "@exportDark": {
+    "description": "key: export.dark"
+  },
+  "exportDarkHint": "Same hues, flipped tones, all pass AA",
+  "@exportDarkHint": {
+    "description": "key: export.darkHint"
+  },
+  "exportMood": "Mood",
+  "@exportMood": {
+    "description": "key: export.mood"
+  },
+  "moodWarm": "Warm",
+  "@moodWarm": {
+    "description": "key: mood.warm"
+  },
+  "moodCool": "Cool",
+  "@moodCool": {
+    "description": "key: mood.cool"
+  },
+  "moodNeutral": "Neutral",
+  "@moodNeutral": {
+    "description": "key: mood.neutral"
+  },
+  "moodCalm": "Calm",
+  "@moodCalm": {
+    "description": "key: mood.calm"
+  },
+  "moodVivid": "Vivid",
+  "@moodVivid": {
+    "description": "key: mood.vivid"
+  },
+  "moodLight": "Light",
+  "@moodLight": {
+    "description": "key: mood.light"
+  },
+  "moodDark": "Dark",
+  "@moodDark": {
+    "description": "key: mood.dark"
+  },
+  "moodBalanced": "Balanced",
+  "@moodBalanced": {
+    "description": "key: mood.balanced"
+  },
+  "homeGalleryTitle": "From a photo or the camera",
+  "@homeGalleryTitle": {
+    "description": "key: home.galleryTitle"
+  },
+  "homeGalleryHint": "Open a gallery photo or point the camera, then use the eyedropper, palette and tools on it",
+  "@homeGalleryHint": {
+    "description": "key: home.galleryHint"
+  },
+  "homeGalleryOpen": "Open a photo",
+  "@homeGalleryOpen": {
+    "description": "key: home.galleryOpen"
+  },
+  "homeGalleryFailed": "Could not open that photo",
+  "@homeGalleryFailed": {
+    "description": "key: home.galleryFailed"
+  },
+  "sourceGallery": "Gallery photo",
+  "@sourceGallery": {
+    "description": "key: source.gallery"
+  },
+  "libraryPinWidget": "Pin to the widget",
+  "@libraryPinWidget": {
+    "description": "key: library.pinWidget"
+  },
+  "libraryUnpinWidget": "Unpin from the widget",
+  "@libraryUnpinWidget": {
+    "description": "key: library.unpinWidget"
+  },
+  "libraryPinned": "Pinned to the widget",
+  "@libraryPinned": {
+    "description": "key: library.pinned"
+  },
+  "diffTitle": "Compare versions",
+  "@diffTitle": {
+    "description": "key: diff.title"
+  },
+  "diffOpen": "Compare with another version",
+  "@diffOpen": {
+    "description": "key: diff.open"
+  },
+  "diffEmpty": "No other palette from the same app",
+  "@diffEmpty": {
+    "description": "key: diff.empty"
+  },
+  "diffEmptyHint": "After the app updates, save a palette from it again and compare",
+  "@diffEmptyHint": {
+    "description": "key: diff.emptyHint"
+  },
+  "diffAgainst": "Compare with",
+  "@diffAgainst": {
+    "description": "key: diff.against"
+  },
+  "diffNoVersion": "No version",
+  "@diffNoVersion": {
+    "description": "key: diff.noVersion"
+  },
+  "diffSummary": "{changed} changed · {added} new · {removed} removed · {same} unchanged",
+  "@diffSummary": {
+    "description": "key: diff.summary",
+    "placeholders": {
+      "changed": {
+        "type": "int"
+      },
+      "added": {
+        "type": "int"
+      },
+      "removed": {
+        "type": "int"
+      },
+      "same": {
+        "type": "int"
+      }
+    }
+  },
+  "diffChanged": "Changed",
+  "@diffChanged": {
+    "description": "key: diff.changed"
+  },
+  "diffAdded": "New",
+  "@diffAdded": {
+    "description": "key: diff.added"
+  },
+  "diffRemoved": "Removed",
+  "@diffRemoved": {
+    "description": "key: diff.removed"
+  },
+  "diffSame": "Unchanged",
+  "@diffSame": {
+    "description": "key: diff.same"
+  },
+  "diffMissing": "This palette was deleted",
+  "@diffMissing": {
+    "description": "key: diff.missing"
+  },
+  "settingsShake": "Shake to capture",
+  "@settingsShake": {
+    "description": "key: settings.shake"
+  },
+  "settingsShakeHint": "Shake the phone while the bubble is on instead of tapping it",
+  "@settingsShakeHint": {
+    "description": "key: settings.shakeHint"
+  },
+  "settingsSpeak": "Speak the color name",
+  "@settingsSpeak": {
+    "description": "key: settings.speak"
+  },
+  "settingsSpeakHint": "The eyedropper says the color name when you lift your finger",
+  "@settingsSpeakHint": {
+    "description": "key: settings.speakHint"
+  },
+  "settingsSpeakNoVoice": "No offline voice for this language on the device. Download one in text-to-speech settings",
+  "@settingsSpeakNoVoice": {
+    "description": "key: settings.speakNoVoice"
+  },
+  "settingsSpeakGetVoice": "Get a voice",
+  "@settingsSpeakGetVoice": {
+    "description": "key: settings.speakGetVoice"
+  },
+  "commonListSeparator": ", ",
+  "@commonListSeparator": {
+    "description": "key: common.listSeparator"
+  },
+  "sourceCamera": "Camera",
+  "@sourceCamera": {
+    "description": "key: source.camera"
+  },
+  "homeCameraOpen": "Camera",
+  "@homeCameraOpen": {
+    "description": "key: home.cameraOpen"
+  },
+  "cameraTitle": "Camera",
+  "@cameraTitle": {
+    "description": "key: camera.title"
+  },
+  "cameraFreeze": "Freeze the frame",
+  "@cameraFreeze": {
+    "description": "key: camera.freeze"
+  },
+  "cameraHint": "Aim the circle at a color, then tap to freeze the frame and open it in the inspector",
+  "@cameraHint": {
+    "description": "key: camera.hint"
+  },
+  "cameraDenied": "The app needs the camera permission to read its colors",
+  "@cameraDenied": {
+    "description": "key: camera.denied"
+  },
+  "cameraUnavailable": "Could not open the camera",
+  "@cameraUnavailable": {
+    "description": "key: camera.unavailable"
+  },
+  "cameraOpenSettings": "Open settings",
+  "@cameraOpenSettings": {
+    "description": "key: camera.openSettings"
+  },
+  "cameraRetry": "Try again",
+  "@cameraRetry": {
+    "description": "key: camera.retry"
+  },
+  "cameraFreezeFailed": "Could not freeze the frame, try again",
+  "@cameraFreezeFailed": {
+    "description": "key: camera.freezeFailed"
+  }
+}

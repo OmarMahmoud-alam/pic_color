@@ -1,0 +1,3 @@
+class OnboardingRequest {
+  const OnboardingRequest();
+}
