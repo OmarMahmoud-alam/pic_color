@@ -51,6 +51,7 @@ android/key.properties
 
 # Claude Code local settings
 .claude/
+CLAUDE.md
 
 
 # Build artifacts collected by tool/build.sh

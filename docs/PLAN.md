@@ -13,7 +13,7 @@
 اللي بيميّزنا عن Pixolor وScreen Color Picker هو الإشارة على العناصر، وفحص العناصر، وتصدير الثيم.
 
 ## §2 قرارات معمارية (منتهية)
-- **المشروع نسخة من `flutter_core`** وماشي على كل قواعده اللي في `.claude/rules/` وعلى الـ skills بتاعته: Clean Architecture، وCubit واحد وState واحدة لكل feature، وGetIt، وGoRouter، وView ← Section ← Widget، و`context.tr`، وعربي الأول (RTL).
+- **المشروع نسخة من `flutter_core`** وماشي على قواعده: Clean Architecture، وCubit واحد وState واحدة لكل feature، وGetIt، وGoRouter، وView ← Section ← Widget، و`context.tr`، وعربي الأول (RTL).
   - اتشال login وverify_otp وhome بتوع القالب، واتشال Firebase والـ push، لأن مفيش backend.
   - `network/` و`session/` فضلوا في الكود من غير ما يتنادوا، عشان لو احتجنا سيرفر بعدين (المعرض المجتمعي).
 - **Flutter 3.47.7، وAndroid بس** (minSdk 26، targetSdk آخر إصدار).
@@ -55,7 +55,6 @@
 ## §3 هيكل المشروع
 ```
 pic_color/                       (نسخة من flutter_core)
-  CLAUDE.md                      قسم pic_color في الأول + دليل القالب
   docs/  PLAN.md  FEATURES.md  DATA.md  PROGRESS.md  ARCHITECTURE.md
   android/app/src/main/kotlin/com/omar/pic_color/
     MainActivity.kt              channel الصلاحيات + فتح الـ service

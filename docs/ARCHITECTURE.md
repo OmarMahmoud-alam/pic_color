@@ -2,7 +2,7 @@
 
 Pic Color is a **feature-first Clean Architecture** Flutter app with **one Cubit + one State per feature** (a second cubit only for a totally separate concern), GetIt for DI, GoRouter for navigation, Flutter gen-l10n for Arabic-first localization and `responsive_framework` for sizing. It has **no backend and no network**: data comes from sqflite, `SharedPreferences` and the Kotlin side over platform channels.
 
-The rules that enforce this live in [`.claude/rules/`](../.claude/rules) and the workflows in [`.claude/skills/`](../.claude/skills). This document explains *why the shape is what it is* and how a call flows through it. Product decisions are in [`PLAN.md`](PLAN.md), data and the native contract in [`DATA.md`](DATA.md).
+This document explains *why the shape is what it is* and how a call flows through it. Product decisions are in [`PLAN.md`](PLAN.md), data and the native contract in [`DATA.md`](DATA.md).
 
 ---
 
@@ -66,7 +66,7 @@ PickerCubit.save()
 
 ## 4. The single-state pattern
 
-One state class with a status per independent async action and every field the screen shows. Several things can be in flight at once (a list loading *and* a button saving), and each section `BlocSelector`s exactly the field it needs, so nothing else rebuilds. A sealed hierarchy is used when a screen is always in exactly one mode. The decision guide is "Choosing the state shape" in `.claude/rules/20-state-management.md`.
+One state class with a status per independent async action and every field the screen shows. Several things can be in flight at once (a list loading *and* a button saving), and each section `BlocSelector`s exactly the field it needs, so nothing else rebuilds. A sealed hierarchy is used when a screen is always in exactly one mode.
 
 ## 5. Presentation: View → Section → Widget
 
@@ -113,12 +113,10 @@ lib/
 ├── main.dart           the app: logger → DI (restores locale) → runApp
 ├── overlay_main.dart   the bubble engine
 ├── app.dart            MaterialApp.router + locale/theme listeners
-├── core/               shared infrastructure (module map in CLAUDE.md)
+├── core/               shared infrastructure
 ├── translate/          l10n/*.arb → generated/, AppLocaleController, context.tr, LocaleKeys
 └── features/           overlay_bubble, inspector, library, collections, color_details,
                         export, camera_pick, theme_diff, settings, permissions, home, intro/splash
 android/app/src/main/kotlin/…   overlay service, capture, tile, widget, shake, speech
 tool/                   create_feature.dart, generate_locale_keys.dart, make_icon.py, build.sh
-.claude/rules/          enforced conventions (path-scoped)
-.claude/skills/         create-feature, add-translation, add-theme, release-build, debug-issue, clean-cubit, clean-code
 ```
