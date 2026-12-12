@@ -1,24 +1,7 @@
 {
   "version": "0.2.0",
   "configurations": [
-    {
-      "name": "flutter_core (.env)",
-      "request": "launch",
-      "type": "dart",
-      "toolArgs": ["--dart-define-from-file=.env"]
-    },
-    {
-      "name": "flutter_core (.env.staging)",
-      "request": "launch",
-      "type": "dart",
-      "toolArgs": ["--dart-define-from-file=.env.staging"]
-    },
-    {
-      "name": "flutter_core (.env.prod, release)",
-      "request": "launch",
-      "type": "dart",
-      "flutterMode": "release",
-      "toolArgs": ["--dart-define-from-file=.env.prod"]
-    }
+    { "name": "pic_color", "request": "launch", "type": "dart" },
+    { "name": "pic_color (release)", "request": "launch", "type": "dart", "flutterMode": "release" }
   ]
 }

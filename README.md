@@ -57,16 +57,15 @@ android/app/src/main/kotlin/…/overlay   native overlay service, capture, tile,
 Requires Android 8.0+ (API 26).
 
 ```bash
-cp .env.example .env
 flutter pub get
 flutter test
-flutter run --dart-define-from-file=.env
+flutter run
 ```
 
 Release APK for one ABI:
 
 ```bash
-tool/build.sh apk --split --env prod --target-platform android-arm64
+tool/build.sh apk --split --target-platform android-arm64
 ```
 
 Android signing: copy `android/key.properties.example` to `android/key.properties`. Without it, release builds are signed with the debug key.

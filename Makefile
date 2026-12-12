@@ -1,11 +1,8 @@
-# Shortcuts around tool/build.sh. `make apk`, `make aab ENV=prod`, `make ipa ENV=prod`
-ENV ?= default
-ENV_FLAG := $(if $(filter default,$(ENV)),,--env $(ENV))
+# Shortcuts around tool/build.sh. `make apk`, `make apk-split`, `make aab`, `make ipa`
 
 .PHONY: setup get gen analyze test run apk apk-split aab ipa clean
 
-setup: ## first-time: copy env template + fetch deps + generate l10n
-	@[ -f .env ] || cp .env.example .env
+setup: ## first-time: fetch deps + generate l10n
 	flutter pub get
 	$(MAKE) gen
 
@@ -22,20 +19,20 @@ analyze:
 test:
 	flutter test
 
-run: ## debug run with .env
-	flutter run --dart-define-from-file=.env
+run:
+	flutter run
 
 apk:
-	tool/build.sh apk $(ENV_FLAG)
+	tool/build.sh apk
 
 apk-split:
-	tool/build.sh apk --split $(ENV_FLAG)
+	tool/build.sh apk --split
 
 aab:
-	tool/build.sh appbundle $(ENV_FLAG)
+	tool/build.sh appbundle
 
 ipa:
-	tool/build.sh ipa $(ENV_FLAG)
+	tool/build.sh ipa
 
 clean:
 	flutter clean

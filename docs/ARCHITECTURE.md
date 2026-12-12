@@ -121,7 +121,7 @@ Cubits live outside GetIt on purpose: the route constructs one with its reposito
 
 | Concern | Mechanism |
 |---|---|
-| **Environment** | `.env` → `--dart-define-from-file` → `Env` (compile-time consts). `ApiConstants.baseUrl = Env.baseUrl`. |
+| **Environment** | None: no backend, no `.env`. `ApiConstants.baseUrl` is empty and the network layer is dormant. |
 | **Session** | `SecureStorage` holds the JWT; `AuthToken` parses expiry; `SplashCubit` decides login vs home; `DioConsumer` clears + notifies on 401; `App` listens and routes to login. |
 | **Language** | `AppLocaleController` (persisted) → `MaterialApp.locale`; `AppLanguage` mirrors it into the `Accept-Language` header; `LocalizationHelper` for context-free access. |
 | **Responsive** | `AppResponsiveBuilder` in `MaterialApp.builder`: `ResponsiveScaledBox(375)` on phones, `MaxWidthBox(600)` on tablets. Code writes plain design-px numbers. |

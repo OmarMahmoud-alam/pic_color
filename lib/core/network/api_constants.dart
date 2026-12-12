@@ -1,8 +1,5 @@
-import 'package:pic_color/core/config/env.dart';
-
-/// Endpoint paths. The host comes from `.env` (`BASE_URL`) via [Env] —
-/// `flutter run --dart-define-from-file=.env`. Plain-HTTP hosts work in
-/// debug/profile builds only — release builds forbid cleartext.
+/// Endpoint paths from the starter template. Pic Color has no backend and no
+/// INTERNET permission, so this layer is dormant and [baseUrl] is empty.
 ///
 /// Every endpoint is a `static const String` (or a `static String fn(id)` for
 /// parameterised paths) grouped by feature. Data sources are the only place
@@ -10,7 +7,7 @@ import 'package:pic_color/core/config/env.dart';
 class ApiConstants {
   const ApiConstants._();
 
-  static const String baseUrl = Env.baseUrl;
+  static const String baseUrl = '';
   static const Duration connectTimeout = Duration(seconds: 30);
   static const Duration receiveTimeout = Duration(seconds: 30);
 
