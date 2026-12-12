@@ -1,9 +1,9 @@
 /// Pagination kit — every list that loads pages uses this, never a hand-rolled
 /// scroll listener.
 ///
-/// Data layer:   `PagedResponse<T>.fromJson(json, Item.fromJson)`, `PagedRequest`
+/// Data layer:   `PagedResponse<T>`
 /// Cubit state:  `AppPagingState<T>` + `.loading() / .appendPage() / .failed() / .reset()`
-/// UI:           `AppPagedListView` / `AppPagedGridView` / `AppPagedSliverList`
+/// UI:           `AppPagedListView`
 library;
 
 export 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart'

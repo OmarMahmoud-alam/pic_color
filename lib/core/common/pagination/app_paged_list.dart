@@ -14,7 +14,6 @@ PagedChildBuilderDelegate<T> appPagedDelegate<T>({
   required String emptyTitle,
   String? emptyMessage,
   IconData? emptyIcon,
-  String? emptySvgAsset,
   String? emptyActionLabel,
   VoidCallback? onEmptyAction,
   WidgetBuilder? firstPageProgressIndicatorBuilder,
@@ -36,7 +35,6 @@ PagedChildBuilderDelegate<T> appPagedDelegate<T>({
       title: emptyTitle,
       message: emptyMessage,
       icon: emptyIcon,
-      svgAsset: emptySvgAsset,
       actionLabel: emptyActionLabel,
       onAction: onEmptyAction,
     ),
@@ -74,7 +72,6 @@ class AppPagedListView<T> extends StatelessWidget {
     this.onRefresh,
     this.emptyMessage,
     this.emptyIcon,
-    this.emptySvgAsset,
     this.emptyActionLabel,
     this.onEmptyAction,
     this.padding = const EdgeInsetsDirectional.all(16),
@@ -90,7 +87,6 @@ class AppPagedListView<T> extends StatelessWidget {
   final String emptyTitle;
   final String? emptyMessage;
   final IconData? emptyIcon;
-  final String? emptySvgAsset;
   final String? emptyActionLabel;
   final VoidCallback? onEmptyAction;
   final EdgeInsetsGeometry padding;
@@ -114,7 +110,6 @@ class AppPagedListView<T> extends StatelessWidget {
         emptyTitle: emptyTitle,
         emptyMessage: emptyMessage,
         emptyIcon: emptyIcon,
-        emptySvgAsset: emptySvgAsset,
         emptyActionLabel: emptyActionLabel,
         onEmptyAction: onEmptyAction,
         firstPageProgressIndicatorBuilder: firstPageProgressIndicatorBuilder,
@@ -123,99 +118,5 @@ class AppPagedListView<T> extends StatelessWidget {
     );
     if (onRefresh == null) return list;
     return AppRefreshIndicator(onRefresh: onRefresh!, child: list);
-  }
-}
-
-/// Grid variant of [AppPagedListView].
-class AppPagedGridView<T> extends StatelessWidget {
-  const AppPagedGridView({
-    super.key,
-    required this.state,
-    required this.fetchNextPage,
-    required this.itemBuilder,
-    required this.emptyTitle,
-    required this.gridDelegate,
-    this.onRefresh,
-    this.emptyMessage,
-    this.emptyIcon,
-    this.padding = const EdgeInsetsDirectional.all(16),
-    this.firstPageProgressIndicatorBuilder,
-  });
-
-  final PagingState<int, T> state;
-  final VoidCallback fetchNextPage;
-  final Future<void> Function()? onRefresh;
-  final Widget Function(BuildContext context, T item, int index) itemBuilder;
-  final String emptyTitle;
-  final String? emptyMessage;
-  final IconData? emptyIcon;
-  final SliverGridDelegate gridDelegate;
-  final EdgeInsetsGeometry padding;
-  final WidgetBuilder? firstPageProgressIndicatorBuilder;
-
-  @override
-  Widget build(BuildContext context) {
-    final grid = PagedGridView<int, T>(
-      state: state,
-      fetchNextPage: fetchNextPage,
-      padding: padding,
-      physics: const AlwaysScrollableScrollPhysics(),
-      gridDelegate: gridDelegate,
-      builderDelegate: appPagedDelegate<T>(
-        itemBuilder: itemBuilder,
-        onRetry: fetchNextPage,
-        error: state.error,
-        emptyTitle: emptyTitle,
-        emptyMessage: emptyMessage,
-        emptyIcon: emptyIcon,
-        firstPageProgressIndicatorBuilder: firstPageProgressIndicatorBuilder,
-      ),
-    );
-    if (onRefresh == null) return grid;
-    return AppRefreshIndicator(onRefresh: onRefresh!, child: grid);
-  }
-}
-
-/// Sliver variant for screens composed with `CustomScrollView` (a header
-/// section above the list). The enclosing scroll view owns refresh.
-class AppPagedSliverList<T> extends StatelessWidget {
-  const AppPagedSliverList({
-    super.key,
-    required this.state,
-    required this.fetchNextPage,
-    required this.itemBuilder,
-    required this.emptyTitle,
-    this.emptyMessage,
-    this.emptyIcon,
-    this.separatorBuilder,
-    this.firstPageProgressIndicatorBuilder,
-  });
-
-  final PagingState<int, T> state;
-  final VoidCallback fetchNextPage;
-  final Widget Function(BuildContext context, T item, int index) itemBuilder;
-  final String emptyTitle;
-  final String? emptyMessage;
-  final IconData? emptyIcon;
-  final IndexedWidgetBuilder? separatorBuilder;
-  final WidgetBuilder? firstPageProgressIndicatorBuilder;
-
-  @override
-  Widget build(BuildContext context) {
-    return PagedSliverList<int, T>.separated(
-      state: state,
-      fetchNextPage: fetchNextPage,
-      separatorBuilder:
-          separatorBuilder ?? (_, _) => const SizedBox(height: 12),
-      builderDelegate: appPagedDelegate<T>(
-        itemBuilder: itemBuilder,
-        onRetry: fetchNextPage,
-        error: state.error,
-        emptyTitle: emptyTitle,
-        emptyMessage: emptyMessage,
-        emptyIcon: emptyIcon,
-        firstPageProgressIndicatorBuilder: firstPageProgressIndicatorBuilder,
-      ),
-    );
   }
 }

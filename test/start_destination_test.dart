@@ -7,76 +7,41 @@ import 'package:flutter_test/flutter_test.dart';
 
 class _FakeSplashRepository implements SplashRepository {
   _FakeSplashRepository({
-    required this.onboardingSeen,
     this.permissionsGranted = true,
     this.permissionsFail = false,
   });
 
-  final bool onboardingSeen;
   final bool permissionsGranted;
   final bool permissionsFail;
-  int reads = 0;
 
   @override
   Future<ApiResult<bool>> hasRequiredPermissions(SplashRequest request) async =>
       permissionsFail
       ? const ApiResult.failure(PlatformFailure())
       : ApiResult.success(permissionsGranted);
-
-  @override
-  Future<bool> isOnboardingSeen(SplashRequest request) async {
-    reads++;
-    return onboardingSeen;
-  }
 }
 
 void main() {
   group('GetStartDestinationUseCase', () {
-    test('goes straight to home while onboarding is off', () async {
-      final repository = _FakeSplashRepository(onboardingSeen: false);
-      final destination = await GetStartDestinationUseCase(repository)(
-        const SplashRequest(),
-      );
-      expect(destination, StartDestination.home);
-      expect(repository.reads, 0);
-    });
+    Future<StartDestination> start(_FakeSplashRepository repository) =>
+        GetStartDestinationUseCase(repository)(const SplashRequest());
 
-    test('first launch goes to onboarding when it is on', () async {
-      final destination = await GetStartDestinationUseCase(
-        _FakeSplashRepository(onboardingSeen: false),
-        onboardingEnabled: true,
-      )(const SplashRequest());
-      expect(destination, StartDestination.onboarding);
-    });
-
-    test('onboarding seen goes to home', () async {
-      final destination = await GetStartDestinationUseCase(
-        _FakeSplashRepository(onboardingSeen: true),
-        onboardingEnabled: true,
-      )(const SplashRequest());
-      expect(destination, StartDestination.home);
+    test('every permission granted goes to home', () async {
+      expect(await start(_FakeSplashRepository()), StartDestination.home);
     });
 
     test('a missing required permission goes to permissions', () async {
-      final destination = await GetStartDestinationUseCase(
-        _FakeSplashRepository(onboardingSeen: true, permissionsGranted: false),
-        onboardingEnabled: true,
-      )(const SplashRequest());
-      expect(destination, StartDestination.permissions);
-    });
-
-    test('permissions win over the default home', () async {
-      final destination = await GetStartDestinationUseCase(
-        _FakeSplashRepository(onboardingSeen: false, permissionsGranted: false),
-      )(const SplashRequest());
-      expect(destination, StartDestination.permissions);
+      expect(
+        await start(_FakeSplashRepository(permissionsGranted: false)),
+        StartDestination.permissions,
+      );
     });
 
     test('a platform error reading permissions goes to permissions', () async {
-      final destination = await GetStartDestinationUseCase(
-        _FakeSplashRepository(onboardingSeen: true, permissionsFail: true),
-      )(const SplashRequest());
-      expect(destination, StartDestination.permissions);
+      expect(
+        await start(_FakeSplashRepository(permissionsFail: true)),
+        StartDestination.permissions,
+      );
     });
   });
 }

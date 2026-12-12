@@ -18,8 +18,6 @@ extension ThemeX on BuildContext {
       Theme.of(this).extension<AppTextTheme>() ??
       AppTextTheme.from(AppThemes.defaultTheme.palette);
 
-  bool get isDarkTheme => colors.isDark;
-
   /// Switches the app theme (`'light'`, `'dark'`, `AppThemeController.systemId`
   /// …) and persists it. No-op for ids not in `AppThemes.all`.
   Future<void> setTheme(String id) => sl<AppThemeController>().setTheme(id);

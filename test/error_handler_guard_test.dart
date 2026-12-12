@@ -1,6 +1,6 @@
 import 'package:pic_color/core/error/error_handler.dart';
 import 'package:pic_color/core/error/failure.dart';
-import 'package:pic_color/core/network/api_exception.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -20,13 +20,13 @@ void main() {
       );
     });
 
-    test('maps an ApiException through handleException', () async {
+    test('maps a PlatformException to a PlatformFailure', () async {
       final result = await ErrorHandler.guard<void>(
-        () async => throw const ApiException(code: 401),
+        () async => throw PlatformException(code: 'boom'),
       );
       expect(
         result.fold(onSuccess: (_) => null, onFailure: (f) => f),
-        isA<AuthFailure>(),
+        isA<PlatformFailure>(),
       );
     });
   });

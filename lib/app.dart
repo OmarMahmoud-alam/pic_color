@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import 'package:pic_color/core/Router/app_router.dart';
-import 'package:pic_color/core/general/app_language.dart';
 import 'package:pic_color/core/locator/service_locator.dart';
 import 'package:pic_color/core/responsive/app_responsive_builder.dart';
 import 'package:pic_color/core/theme/theme.dart';
@@ -20,21 +19,6 @@ class App extends StatefulWidget {
 class _AppState extends State<App> {
   final AppLocaleController _localeController = sl<AppLocaleController>();
   final AppThemeController _themeController = sl<AppThemeController>();
-
-  @override
-  void initState() {
-    super.initState();
-    _localeController.addListener(_onLocaleChanged);
-    _onLocaleChanged();
-  }
-
-  void _onLocaleChanged() => sl<AppLanguage>().update(_localeController.locale);
-
-  @override
-  void dispose() {
-    _localeController.removeListener(_onLocaleChanged);
-    super.dispose();
-  }
 
   @override
   Widget build(BuildContext context) {

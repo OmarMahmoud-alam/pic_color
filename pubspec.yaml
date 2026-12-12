@@ -11,43 +11,31 @@ dependencies:
   flutter:
     sdk: flutter
 
-  cupertino_icons: ^1.0.8
-
   # Localization (Arabic-first, RTL by default)
   intl: ^0.20.2
 
   # Responsive layout — replaces flutter_screenutil (see core/responsive/)
   responsive_framework: ^1.5.1
 
-  # UI
-  flutter_svg: ^2.0.0
-  cached_network_image: ^3.4.1
-
   # State management & DI & routing
   flutter_bloc: ^9.1.1
   get_it: ^9.2.1
   go_router: ^17.2.3
 
-  # Networking
-  dio: ^5.10.0
-  pretty_dio_logger: ^1.4.0
-  logging: ^1.3.0
-
   # Storage
-  flutter_secure_storage: ^11.2.0
   shared_preferences: ^2.5.3
+
+  # Logging
+  logging: ^1.3.0
 
   # Media & permissions
   image_picker: ^1.1.2
   permission_handler: ^11.3.1
-  url_launcher: ^6.3.1
 
-  # Crash reporting — DISABLED. Re-enable with core/general/app_error_reporter.dart.
-  # firebase_crashlytics: ^5.0.0
   flutter_localizations:
     sdk: flutter
   infinite_scroll_pagination: ^5.1.1
-  package_info_plus: ^10.2.1 # installed version for the update notice
+  package_info_plus: ^10.2.1 # the version shown in Settings
   sqflite: ^2.4.6
   # Pure Dart; the same HCT code ColorScheme.fromSeed uses (F20). Pinned by the SDK.
   material_color_utilities: any
@@ -55,14 +43,6 @@ dependencies:
   share_plus: ^13.3.1
   path: ^1.9.1
   camera: ^0.12.2
-
-  # Location — DISABLED. Re-enable together with
-  # core/services/location_service.dart, geocoding_service.dart,
-  # location_tracking_service.dart and core/utils/geo_distance.dart.
-  # geolocator: ^13.0.2
-  # geocoding: ^3.0.0
-  # flutter_map: ^8.3.1
-  # latlong2: ^0.10.1
 
 dev_dependencies:
   flutter_test:
@@ -75,22 +55,19 @@ dev_dependencies:
 # Drawn by tool/make_icon.py (the bubble mark: spectrum ring + eyedropper).
 flutter_launcher_icons:
   android: "ic_launcher"
-  ios: true
-  image_path: "assets/images/mainicon.png"
+  ios: false
+  image_path: "assets/launcher/mainicon.png"
   adaptive_icon_background: "#0E0F12"
-  adaptive_icon_foreground: "assets/images/icon_foreground.png"
-  adaptive_icon_monochrome: "assets/images/icon_monochrome.png"
+  adaptive_icon_foreground: "assets/launcher/icon_foreground.png"
+  adaptive_icon_monochrome: "assets/launcher/icon_monochrome.png"
   min_sdk_android: 26
-  remove_alpha_ios: true
 
 flutter:
   uses-material-design: true
   generate: true
 
   assets:
-    - assets/icons/
     - assets/images/
-    - assets/images/onboarding/
 
   fonts:
     - family: ReadexPro

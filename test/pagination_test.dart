@@ -2,32 +2,11 @@ import 'package:pic_color/core/common/pagination/pagination.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  group('PagedResponse.fromJson', () {
-    test('parses Laravel meta shape', () {
-      final page = PagedResponse.fromJson({
-        'data': [
-          {'id': 1},
-          {'id': 2},
-        ],
-        'meta': {'current_page': 1, 'last_page': 3, 'total': 25},
-      }, (j) => j['id'] as int);
-      expect(page.items, [1, 2]);
-      expect(page.hasMore, isTrue);
-      expect(page.nextPage, 2);
-      expect(page.total, 25);
-    });
-
-    test('parses flat shape with string numbers', () {
-      final page = PagedResponse.fromJson({
-        'items': [
-          {'id': 9},
-        ],
-        'current_page': '2',
-        'last_page': '2',
-      }, (j) => j['id'] as int);
-      expect(page.currentPage, 2);
-      expect(page.hasMore, isFalse);
-    });
+  test('PagedResponse knows whether more pages follow', () {
+    const first = PagedResponse(items: [1, 2], currentPage: 1, lastPage: 3);
+    expect(first.hasMore, isTrue);
+    expect(first.nextPage, 2);
+    expect(PagedResponse.single([1]).hasMore, isFalse);
   });
 
   group('AppPagingStateX', () {

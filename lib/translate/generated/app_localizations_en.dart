@@ -12,27 +12,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'Pic Color';
 
   @override
-  String commonUpdateAvailable(String version) {
-    return 'A new version ($version) is available — update from the store';
-  }
-
-  @override
   String get commonRetry => 'Try Again';
 
   @override
   String get commonErrorTitle => 'Something went wrong';
-
-  @override
-  String get commonLinkFailed => 'Couldn\'t open this link on your device';
-
-  @override
-  String get commonToastSuccessTitle => 'Done successfully';
-
-  @override
-  String get commonToastFailureTitle => 'Something went wrong';
-
-  @override
-  String get commonToastInfoTitle => 'Heads up';
 
   @override
   String get commonTimeJustNow => 'Just now';
@@ -74,155 +57,19 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get errorsServer => 'A server error occurred, please try again later';
-
-  @override
-  String get errorsValidation => 'The submitted data is invalid';
-
-  @override
-  String get errorsUnauthorized =>
-      'Your session has expired, please sign in again';
-
-  @override
   String get errorsForbidden => 'You don\'t have permission to do this';
-
-  @override
-  String get errorsNoInternet => 'No internet connection';
-
-  @override
-  String get errorsNetwork => 'Couldn\'t reach the server';
-
-  @override
-  String get errorsTimeout => 'The connection timed out, please try again';
-
-  @override
-  String get errorsCancelled => 'The request was cancelled';
 
   @override
   String get errorsUnknown => 'An unexpected error occurred, please try again';
 
   @override
-  String get onboardingTitle1 => 'Double your profits and customers';
-
-  @override
-  String get onboardingSubtitle1 =>
-      'Track new cleaning and laundry requests straight from the app and start working with one tap.';
-
-  @override
-  String get onboardingTitle2 => 'Accept or decline with ease';
-
-  @override
-  String get onboardingSubtitle2 =>
-      'Review each request\'s details and decide if it suits you with one tap.';
-
-  @override
-  String get onboardingTitle3 => 'Track order status';
-
-  @override
-  String get onboardingSubtitle3 =>
-      'Update the order status from start to finish and keep customers in the loop.';
-
-  @override
-  String get onboardingNext => 'Next';
-
-  @override
-  String get onboardingSkip => 'Skip';
-
-  @override
-  String get onboardingLogin => 'Sign In';
-
-  @override
-  String get verifyTitle => 'Confirm Sign In';
-
-  @override
-  String get verifySubtitle =>
-      'Enter the 6-digit verification code to sign in to your account';
-
-  @override
-  String get verifyIncompleteCode => 'Please enter the full code';
-
-  @override
-  String get verifyInvalidCode => 'Invalid code, please try again';
-
-  @override
-  String get verifyVerify => 'Confirm Code';
-
-  @override
-  String get verifyResendPrompt => 'Didn\'t get the code?';
-
-  @override
-  String get verifyResendCode => 'Resend';
-
-  @override
-  String verifyResendIn(int seconds) {
-    return 'You can resend in $seconds seconds';
-  }
-
-  @override
-  String get verifyCodeResent => 'Code resent successfully';
-
-  @override
-  String get verifyResendFailed => 'Failed to resend code, please try again';
-
-  @override
-  String get verifySuccessTitle => 'Verified Successfully';
-
-  @override
-  String get verifySuccessSubtitle => 'Setting up your account...';
-
-  @override
   String get homeTitle => 'Pic Color';
-
-  @override
-  String get formRequired => 'This field is required';
-
-  @override
-  String get formSelect => 'Select';
-
-  @override
-  String get formSelectDate => 'Select date';
-
-  @override
-  String get formSelectLocation => 'Select location';
-
-  @override
-  String get formUseCurrentLocation => 'Use my current location';
-
-  @override
-  String get formChooseImage => 'Choose image';
-
-  @override
-  String get formChooseFile => 'Choose file';
-
-  @override
-  String get formCamera => 'Camera';
-
-  @override
-  String get formGallery => 'Gallery';
-
-  @override
-  String get formRemove => 'Remove';
-
-  @override
-  String get formSearch => 'Search';
-
-  @override
-  String get formShowPassword => 'Show password';
-
-  @override
-  String get formHidePassword => 'Hide password';
-
-  @override
-  String get formChange => 'Change';
 
   @override
   String get settingsThemeLight => 'Light';
 
   @override
   String get settingsThemeDark => 'Dark';
-
-  @override
-  String get settingsThemeSystem => 'System default';
 
   @override
   String get errorsPlatform =>
@@ -244,12 +91,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get permissionsTitle => 'Welcome to Pic Color';
-
-  @override
-  String get overlayBubbleTitle => 'Bubble';
-
-  @override
-  String get inspectorTitle => 'Frozen screen';
 
   @override
   String get homeBubbleRunning => 'The bubble is on';
@@ -297,9 +138,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get overlayBubbleClose => 'Close';
-
-  @override
-  String get inspectorFrozen => 'Frozen';
 
   @override
   String get inspectorCaptureAgain => 'Capture again';
@@ -375,9 +213,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pickerFormatHint => 'Tap the value to change the format';
 
   @override
-  String get pickerContrast => 'Contrast';
-
-  @override
   String get pickerOnWhite => 'White';
 
   @override
@@ -435,9 +270,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get librarySearchHint => 'Search by code, app or note';
-
-  @override
-  String get librarySearch => 'Search';
 
   @override
   String get libraryGroupByApp => 'By app';
@@ -973,9 +805,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get collectionsPickerTitle => 'Choose collections';
 
   @override
-  String get collectionsSaved => 'Saved';
-
-  @override
   String get collectionsFailed => 'Something went wrong, try again';
 
   @override
@@ -1182,9 +1011,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeCameraOpen => 'Camera';
-
-  @override
-  String get cameraTitle => 'Camera';
 
   @override
   String get cameraFreeze => 'Freeze the frame';

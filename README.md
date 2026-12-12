@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/images/mainicon.png" width="96" alt="Pic Color icon"></p>
+<p align="center"><img src="assets/launcher/mainicon.png" width="96" alt="Pic Color icon"></p>
 
 <h1 align="center">Pic Color</h1>
 

@@ -4,7 +4,6 @@
 #   tool/build.sh apk                   # universal APK
 #   tool/build.sh apk --split           # one APK per ABI (smaller downloads)
 #   tool/build.sh appbundle             # Play Store bundle
-#   tool/build.sh ipa                   # iOS App Store archive (macOS + Xcode)
 #   tool/build.sh apk --build-number 42 --build-name 1.2.0
 #
 # Every build: release mode, obfuscated Dart with symbols saved under
@@ -32,13 +31,13 @@ while [[ $# -gt 0 ]]; do
 done
 
 usage() {
-  sed -n '2,12p' "$0" | sed 's/^# \{0,1\}//'
+  sed -n '2,11p' "$0" | sed 's/^# \{0,1\}//'
   exit 1
 }
 
-[[ "$TARGET" =~ ^(apk|appbundle|ipa)$ ]] || usage
+[[ "$TARGET" =~ ^(apk|appbundle)$ ]] || usage
 
-if [[ "$TARGET" != "ipa" && ! -f android/key.properties ]]; then
+if [[ ! -f android/key.properties ]]; then
   echo "warning: android/key.properties missing - artifact will be signed with the DEBUG key" >&2
   echo "         (see android/key.properties.example)" >&2
 fi
@@ -63,7 +62,9 @@ mkdir -p dist
 STAMP="${APP_NAME}-${VERSION}"
 case "$TARGET" in
   apk)
-    for f in build/app/outputs/flutter-apk/app-*release.apk; do
+    if [[ "$SPLIT" == true ]]; then apks=(build/app/outputs/flutter-apk/app-*-release.apk)
+    else apks=(build/app/outputs/flutter-apk/app-release.apk); fi
+    for f in "${apks[@]}"; do
       abi="$(basename "$f" | sed -E 's/^app-(.*)release\.apk$/\1/; s/-$//')"
       out="dist/${STAMP}${abi:+-$abi}.apk"
       cp "$f" "$out"; echo "✔ $out"
@@ -71,10 +72,6 @@ case "$TARGET" in
   appbundle)
     out="dist/${STAMP}.aab"
     cp build/app/outputs/bundle/release/app-release.aab "$out"; echo "✔ $out" ;;
-  ipa)
-    for f in build/ios/ipa/*.ipa; do
-      out="dist/${STAMP}.ipa"; cp "$f" "$out"; echo "✔ $out"
-    done ;;
 esac
 
 [[ "${NO_OBFUSCATE:-false}" != true ]] && echo "ℹ symbols: $SYMBOLS_DIR (archive with the release)"

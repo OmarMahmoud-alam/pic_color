@@ -2,23 +2,19 @@ import 'package:flutter/material.dart';
 
 import 'package:pic_color/core/animation/app_motion.dart';
 import 'package:pic_color/core/animation/app_press_effect.dart';
-import 'package:pic_color/core/common/widgets/animated_chevron_trail.dart';
 import 'package:pic_color/core/theme/theme.dart';
 
-/// Shared primary call-to-action button (used by the login and verify-otp
-/// features). Pure UI — takes everything it needs as parameters.
+/// Shared primary call-to-action button. Pure UI — takes everything it needs
+/// as parameters.
 ///
 /// Motion: the whole button dips slightly while held, and the label/spinner
-/// swap cross-fades instead of popping, so submitting a form reads as one
-/// continuous gesture. Set [showChevronTrail] to add the animated forward
-/// arrows used by the onboarding pill buttons. [height] defaults to the
-/// forms' 52 and is only passed where a design calls for a taller bar.
+/// swap cross-fades instead of popping. [height] defaults to 52 and is only
+/// passed where a design calls for a taller bar.
 class AppPrimaryButton extends StatelessWidget {
   final String label;
   final bool loading;
   final VoidCallback? onPressed;
   final Color? backgroundColor;
-  final bool showChevronTrail;
   final double? height;
 
   const AppPrimaryButton({
@@ -27,7 +23,6 @@ class AppPrimaryButton extends StatelessWidget {
     required this.onPressed,
     this.loading = false,
     this.backgroundColor,
-    this.showChevronTrail = false,
     this.height,
   });
 
@@ -64,7 +59,6 @@ class AppPrimaryButton extends StatelessWidget {
                     key: const ValueKey('label'),
                     label: label,
                     isEnabled: isEnabled,
-                    showChevronTrail: showChevronTrail,
                   ),
           ),
         ),
@@ -73,18 +67,12 @@ class AppPrimaryButton extends StatelessWidget {
   }
 }
 
-/// Label (plus the optional chevron trail) shown in the button's idle state.
+/// Label shown in the button's idle state.
 class _ButtonLabel extends StatelessWidget {
   final String label;
   final bool isEnabled;
-  final bool showChevronTrail;
 
-  const _ButtonLabel({
-    super.key,
-    required this.label,
-    required this.isEnabled,
-    required this.showChevronTrail,
-  });
+  const _ButtonLabel({super.key, required this.label, required this.isEnabled});
 
   @override
   Widget build(BuildContext context) {
@@ -96,20 +84,9 @@ class _ButtonLabel extends StatelessWidget {
 
     // A narrow button (the eyedropper's row) shrinks its label rather
     // than wrapping it onto two lines.
-    if (!showChevronTrail) {
-      return FittedBox(
-        fit: BoxFit.scaleDown,
-        child: Text(label, style: style, maxLines: 1),
-      );
-    }
-
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        AnimatedChevronTrail(color: style.color, animate: isEnabled),
-        const SizedBox(width: 10),
-        Text(label, style: style),
-      ],
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Text(label, style: style, maxLines: 1),
     );
   }
 }

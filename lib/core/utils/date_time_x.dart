@@ -3,24 +3,10 @@ import 'package:intl/intl.dart';
 
 import 'package:pic_color/translate/translate.dart';
 
-/// Locale-aware display formatting for order timestamps. The real API
-/// returns raw ISO datetimes (no pre-formatted display strings like the old
-/// stub assumed) — formatting now happens client-side, once, here.
+/// Locale-aware labels for saved-at timestamps.
 extension DateTimeX on DateTime {
-  String timeLabel(BuildContext context) =>
-      DateFormat.jm(Localizations.localeOf(context).languageCode).format(this);
-
-  /// The full date — "September 4, 2026", "٤ سبتمبر ٢٠٢٦". For rows that own
-  /// a line of their own (reservation details, the completed summary).
+  /// The full date — "September 4, 2026", "٤ سبتمبر ٢٠٢٦".
   String dateLabel(BuildContext context) => DateFormat.yMMMMd(
-    Localizations.localeOf(context).languageCode,
-  ).format(this);
-
-  /// The same date with the month abbreviated — "Sep 4, 2026". For the card
-  /// row that puts the date, a separator, and the time on one line beside a
-  /// service name: the English full form is roughly twice the width of the
-  /// Arabic one and does not fit there, which is what overflowed that row.
-  String compactDateLabel(BuildContext context) => DateFormat.yMMMd(
     Localizations.localeOf(context).languageCode,
   ).format(this);
 

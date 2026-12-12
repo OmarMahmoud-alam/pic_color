@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 
 import 'package:pic_color/core/animation/app_fade_slide_in.dart';
 import 'package:pic_color/core/common/widgets/app_placeholder_action_widget.dart';
@@ -28,7 +27,6 @@ class AppPlaceholderWidget extends StatelessWidget {
   final String title;
   final String? message;
   final IconData? icon;
-  final String? svgAsset;
   final String? actionLabel;
   final VoidCallback? onAction;
   final bool compact;
@@ -39,7 +37,6 @@ class AppPlaceholderWidget extends StatelessWidget {
     this.kind = AppPlaceholderKind.empty,
     this.message,
     this.icon,
-    this.svgAsset,
     this.actionLabel,
     this.onAction,
     this.compact = false,
@@ -62,7 +59,6 @@ class AppPlaceholderWidget extends StatelessWidget {
             enabled: !compact,
             child: _PlaceholderEmblem(
               icon: icon ?? kind.defaultIcon,
-              svgAsset: svgAsset,
               accent: kind.accent(context),
               diameter: compact ? 64 : 84,
             ),
@@ -113,13 +109,11 @@ class AppPlaceholderWidget extends StatelessWidget {
 /// frames the icon without becoming the loudest thing on the screen.
 class _PlaceholderEmblem extends StatelessWidget {
   final IconData icon;
-  final String? svgAsset;
   final Color accent;
   final double diameter;
 
   const _PlaceholderEmblem({
     required this.icon,
-    required this.svgAsset,
     required this.accent,
     required this.diameter,
   });
@@ -134,14 +128,7 @@ class _PlaceholderEmblem extends StatelessWidget {
       height: diameter,
       alignment: Alignment.center,
       decoration: BoxDecoration(color: tint, shape: BoxShape.circle),
-      child: svgAsset == null
-          ? Icon(icon, size: glyphSize, color: accent)
-          : SvgPicture.asset(
-              svgAsset!,
-              width: glyphSize,
-              height: glyphSize,
-              colorFilter: ColorFilter.mode(accent, BlendMode.srcIn),
-            ),
+      child: Icon(icon, size: glyphSize, color: accent),
     );
   }
 }

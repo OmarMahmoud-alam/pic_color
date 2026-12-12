@@ -1,6 +1,6 @@
-# Shortcuts around tool/build.sh. `make apk`, `make apk-split`, `make aab`, `make ipa`
+# Shortcuts around tool/build.sh. `make apk`, `make apk-split`, `make aab`
 
-.PHONY: setup get gen analyze test run apk apk-split aab ipa clean
+.PHONY: setup get gen analyze test run apk apk-split aab clean
 
 setup: ## first-time: fetch deps + generate l10n
 	flutter pub get
@@ -30,9 +30,6 @@ apk-split:
 
 aab:
 	tool/build.sh appbundle
-
-ipa:
-	tool/build.sh ipa
 
 clean:
 	flutter clean

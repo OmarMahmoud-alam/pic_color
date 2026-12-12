@@ -11,7 +11,6 @@ import 'package:pic_color/features/settings/router/settings_router.dart';
 import 'package:pic_color/features/color_details/router/color_details_router.dart';
 import 'package:pic_color/features/collections/router/collections_router.dart';
 import 'package:pic_color/features/export/router/export_router.dart';
-import 'package:pic_color/features/intro/onboarding/router/onboarding_router.dart';
 import 'package:pic_color/features/intro/splash/router/splash_names.dart';
 import 'package:pic_color/features/intro/splash/router/splash_router.dart';
 import 'package:pic_color/features/permissions/router/permissions_router.dart';
@@ -33,7 +32,6 @@ class AppRouter {
     initialLocation: SplashRouterNames.path,
     routes: [
       ...SplashRouter.routes,
-      ...OnboardingRouter.routes,
       ...PermissionsRouter.routes,
       ...ColorDetailsRouter.routes,
       ...ExportRouter.routes,

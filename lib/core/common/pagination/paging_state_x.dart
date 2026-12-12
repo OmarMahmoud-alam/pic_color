@@ -83,5 +83,4 @@ extension AppPagingStateX<T> on PagingState<int, T> {
 
   int get itemCount => items?.length ?? 0;
   bool get isEmpty => itemCount == 0;
-  bool get isFirstLoad => (pages == null || pages!.isEmpty) && isLoading;
 }

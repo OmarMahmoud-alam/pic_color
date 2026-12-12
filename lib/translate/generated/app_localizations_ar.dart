@@ -12,27 +12,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get appTitle => 'Pic Color';
 
   @override
-  String commonUpdateAvailable(String version) {
-    return 'يتوفر إصدار جديد ($version) — حدّث التطبيق من المتجر';
-  }
-
-  @override
   String get commonRetry => 'حاول مرة أخرى';
 
   @override
   String get commonErrorTitle => 'حدث خطأ ما';
-
-  @override
-  String get commonLinkFailed => 'تعذر فتح هذا الرابط على جهازك';
-
-  @override
-  String get commonToastSuccessTitle => 'تمت العملية بنجاح';
-
-  @override
-  String get commonToastFailureTitle => 'حدث خطأ';
-
-  @override
-  String get commonToastInfoTitle => 'تنبيه';
 
   @override
   String get commonTimeJustNow => 'الآن';
@@ -80,154 +63,19 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get errorsServer => 'حدث خطأ في الخادم، حاول مرة أخرى لاحقاً';
-
-  @override
-  String get errorsValidation => 'البيانات المدخلة غير صحيحة';
-
-  @override
-  String get errorsUnauthorized => 'انتهت الجلسة، يرجى تسجيل الدخول مرة أخرى';
-
-  @override
   String get errorsForbidden => 'لا تملك صلاحية القيام بهذا الإجراء';
-
-  @override
-  String get errorsNoInternet => 'لا يوجد اتصال بالإنترنت';
-
-  @override
-  String get errorsNetwork => 'تعذر الاتصال بالخادم';
-
-  @override
-  String get errorsTimeout => 'انتهت مهلة الاتصال، حاول مرة أخرى';
-
-  @override
-  String get errorsCancelled => 'تم إلغاء الطلب';
 
   @override
   String get errorsUnknown => 'حدث خطأ غير متوقع، حاول مرة أخرى';
 
   @override
-  String get onboardingTitle1 => 'ضاعف أرباحك وعملائك';
-
-  @override
-  String get onboardingSubtitle1 =>
-      'تابع طلبات التنظيف والغسيل الجديدة مباشرة من التطبيق وابدأ العمل بضغطة واحدة.';
-
-  @override
-  String get onboardingTitle2 => 'اقبل أو ارفض بسهولة';
-
-  @override
-  String get onboardingSubtitle2 =>
-      'راجع تفاصيل كل طلب وحدد ما إذا كان يناسبك بضغطة واحدة.';
-
-  @override
-  String get onboardingTitle3 => 'تابع حالة الطلبات';
-
-  @override
-  String get onboardingSubtitle3 =>
-      'حدّث حالة الطلب من البداية وحتى اكتمال الخدمة وأبقِ العملاء على اطلاع.';
-
-  @override
-  String get onboardingNext => 'التالي';
-
-  @override
-  String get onboardingSkip => 'تخطي';
-
-  @override
-  String get onboardingLogin => 'تسجيل الدخول';
-
-  @override
-  String get verifyTitle => 'تأكيد تسجيل الدخول';
-
-  @override
-  String get verifySubtitle =>
-      'أدخل رمز التحقق المكون من 6 أرقام لتسجيل الدخول إلى حسابك';
-
-  @override
-  String get verifyIncompleteCode => 'يرجى إدخال الرمز كاملاً';
-
-  @override
-  String get verifyInvalidCode => 'الرمز غير صحيح، حاول مرة أخرى';
-
-  @override
-  String get verifyVerify => 'تأكيد الرمز';
-
-  @override
-  String get verifyResendPrompt => 'ما جاك الرمز؟';
-
-  @override
-  String get verifyResendCode => 'إعادة الإرسال';
-
-  @override
-  String verifyResendIn(int seconds) {
-    return 'يمكنك إعادة الإرسال خلال $seconds ثانية';
-  }
-
-  @override
-  String get verifyCodeResent => 'تم إعادة إرسال الرمز';
-
-  @override
-  String get verifyResendFailed => 'فشل إعادة إرسال الرمز، حاول مرة أخرى';
-
-  @override
-  String get verifySuccessTitle => 'تم التحقق بنجاح';
-
-  @override
-  String get verifySuccessSubtitle => 'جاري تجهيز حسابك...';
-
-  @override
   String get homeTitle => 'Pic Color';
-
-  @override
-  String get formRequired => 'هذا الحقل مطلوب';
-
-  @override
-  String get formSelect => 'اختر';
-
-  @override
-  String get formSelectDate => 'اختر التاريخ';
-
-  @override
-  String get formSelectLocation => 'اختر الموقع';
-
-  @override
-  String get formUseCurrentLocation => 'استخدام موقعي الحالي';
-
-  @override
-  String get formChooseImage => 'اختر صورة';
-
-  @override
-  String get formChooseFile => 'اختر ملف';
-
-  @override
-  String get formCamera => 'الكاميرا';
-
-  @override
-  String get formGallery => 'المعرض';
-
-  @override
-  String get formRemove => 'إزالة';
-
-  @override
-  String get formSearch => 'بحث';
-
-  @override
-  String get formShowPassword => 'إظهار كلمة المرور';
-
-  @override
-  String get formHidePassword => 'إخفاء كلمة المرور';
-
-  @override
-  String get formChange => 'تغيير';
 
   @override
   String get settingsThemeLight => 'فاتح';
 
   @override
   String get settingsThemeDark => 'داكن';
-
-  @override
-  String get settingsThemeSystem => 'حسب النظام';
 
   @override
   String get errorsPlatform => 'حصلت مشكلة في الموبايل، جرّب تاني';
@@ -247,12 +95,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get permissionsTitle => 'أهلاً في Pic Color';
-
-  @override
-  String get overlayBubbleTitle => 'الفقاعة';
-
-  @override
-  String get inspectorTitle => 'الشاشة المتجمّدة';
 
   @override
   String get homeBubbleRunning => 'الفقاعة شغالة';
@@ -300,9 +142,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get overlayBubbleClose => 'اقفل';
-
-  @override
-  String get inspectorFrozen => 'متجمّدة';
 
   @override
   String get inspectorCaptureAgain => 'صوّر تاني';
@@ -375,9 +214,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get pickerFormatHint => 'دوس على القيمة عشان تغيّر الصيغة';
 
   @override
-  String get pickerContrast => 'التباين';
-
-  @override
   String get pickerOnWhite => 'أبيض';
 
   @override
@@ -435,9 +271,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get librarySearchHint => 'دوّر بالكود أو التطبيق أو الملاحظة';
-
-  @override
-  String get librarySearch => 'دوّر';
 
   @override
   String get libraryGroupByApp => 'حسب التطبيق';
@@ -973,9 +806,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get collectionsPickerTitle => 'اختار المجموعات';
 
   @override
-  String get collectionsSaved => 'اتحفظ';
-
-  @override
   String get collectionsFailed => 'حصلت مشكلة، جرّب تاني';
 
   @override
@@ -1181,9 +1011,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get homeCameraOpen => 'الكاميرا';
-
-  @override
-  String get cameraTitle => 'الكاميرا';
 
   @override
   String get cameraFreeze => 'جمّد الصورة';

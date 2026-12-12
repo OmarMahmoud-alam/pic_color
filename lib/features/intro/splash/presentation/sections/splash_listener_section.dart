@@ -3,7 +3,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
 import 'package:pic_color/features/home/router/home_names.dart';
-import 'package:pic_color/features/intro/onboarding/router/onboarding_names.dart';
 import 'package:pic_color/features/intro/splash/domain/use_cases/get_start_destination_use_case.dart';
 import 'package:pic_color/features/intro/splash/presentation/cubit/splash_cubit.dart';
 import 'package:pic_color/features/permissions/router/permissions_names.dart';
@@ -15,7 +14,6 @@ class SplashListenerSection extends StatelessWidget {
 
   static String _routeFor(StartDestination destination) =>
       switch (destination) {
-        StartDestination.onboarding => OnboardingRouterNames.path,
         StartDestination.permissions => PermissionsRouterNames.path,
         StartDestination.home => HomeRouterNames.path,
       };

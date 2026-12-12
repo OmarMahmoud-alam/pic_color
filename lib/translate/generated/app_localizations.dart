@@ -104,12 +104,6 @@ abstract class AppLocalizations {
   /// **'Pic Color'**
   String get appTitle;
 
-  /// key: common.updateAvailable
-  ///
-  /// In en, this message translates to:
-  /// **'A new version ({version}) is available — update from the store'**
-  String commonUpdateAvailable(String version);
-
   /// key: common.retry
   ///
   /// In en, this message translates to:
@@ -121,30 +115,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Something went wrong'**
   String get commonErrorTitle;
-
-  /// key: common.linkFailed
-  ///
-  /// In en, this message translates to:
-  /// **'Couldn\'\'t open this link on your device'**
-  String get commonLinkFailed;
-
-  /// key: common.toast.successTitle
-  ///
-  /// In en, this message translates to:
-  /// **'Done successfully'**
-  String get commonToastSuccessTitle;
-
-  /// key: common.toast.failureTitle
-  ///
-  /// In en, this message translates to:
-  /// **'Something went wrong'**
-  String get commonToastFailureTitle;
-
-  /// key: common.toast.infoTitle
-  ///
-  /// In en, this message translates to:
-  /// **'Heads up'**
-  String get commonToastInfoTitle;
 
   /// key: common.time.justNow
   ///
@@ -176,53 +146,11 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 day ago} other{{count} days ago}}'**
   String commonTimeDaysAgo(int count);
 
-  /// key: errors.server
-  ///
-  /// In en, this message translates to:
-  /// **'A server error occurred, please try again later'**
-  String get errorsServer;
-
-  /// key: errors.validation
-  ///
-  /// In en, this message translates to:
-  /// **'The submitted data is invalid'**
-  String get errorsValidation;
-
-  /// key: errors.unauthorized
-  ///
-  /// In en, this message translates to:
-  /// **'Your session has expired, please sign in again'**
-  String get errorsUnauthorized;
-
   /// key: errors.forbidden
   ///
   /// In en, this message translates to:
   /// **'You don\'\'t have permission to do this'**
   String get errorsForbidden;
-
-  /// key: errors.noInternet
-  ///
-  /// In en, this message translates to:
-  /// **'No internet connection'**
-  String get errorsNoInternet;
-
-  /// key: errors.network
-  ///
-  /// In en, this message translates to:
-  /// **'Couldn\'\'t reach the server'**
-  String get errorsNetwork;
-
-  /// key: errors.timeout
-  ///
-  /// In en, this message translates to:
-  /// **'The connection timed out, please try again'**
-  String get errorsTimeout;
-
-  /// key: errors.cancelled
-  ///
-  /// In en, this message translates to:
-  /// **'The request was cancelled'**
-  String get errorsCancelled;
 
   /// key: errors.unknown
   ///
@@ -230,221 +158,11 @@ abstract class AppLocalizations {
   /// **'An unexpected error occurred, please try again'**
   String get errorsUnknown;
 
-  /// key: onboarding.title1
-  ///
-  /// In en, this message translates to:
-  /// **'Double your profits and customers'**
-  String get onboardingTitle1;
-
-  /// key: onboarding.subtitle1
-  ///
-  /// In en, this message translates to:
-  /// **'Track new cleaning and laundry requests straight from the app and start working with one tap.'**
-  String get onboardingSubtitle1;
-
-  /// key: onboarding.title2
-  ///
-  /// In en, this message translates to:
-  /// **'Accept or decline with ease'**
-  String get onboardingTitle2;
-
-  /// key: onboarding.subtitle2
-  ///
-  /// In en, this message translates to:
-  /// **'Review each request\'\'s details and decide if it suits you with one tap.'**
-  String get onboardingSubtitle2;
-
-  /// key: onboarding.title3
-  ///
-  /// In en, this message translates to:
-  /// **'Track order status'**
-  String get onboardingTitle3;
-
-  /// key: onboarding.subtitle3
-  ///
-  /// In en, this message translates to:
-  /// **'Update the order status from start to finish and keep customers in the loop.'**
-  String get onboardingSubtitle3;
-
-  /// key: onboarding.next
-  ///
-  /// In en, this message translates to:
-  /// **'Next'**
-  String get onboardingNext;
-
-  /// key: onboarding.skip
-  ///
-  /// In en, this message translates to:
-  /// **'Skip'**
-  String get onboardingSkip;
-
-  /// key: onboarding.login
-  ///
-  /// In en, this message translates to:
-  /// **'Sign In'**
-  String get onboardingLogin;
-
-  /// key: verify.title
-  ///
-  /// In en, this message translates to:
-  /// **'Confirm Sign In'**
-  String get verifyTitle;
-
-  /// key: verify.subtitle
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the 6-digit verification code to sign in to your account'**
-  String get verifySubtitle;
-
-  /// key: verify.incompleteCode
-  ///
-  /// In en, this message translates to:
-  /// **'Please enter the full code'**
-  String get verifyIncompleteCode;
-
-  /// key: verify.invalidCode
-  ///
-  /// In en, this message translates to:
-  /// **'Invalid code, please try again'**
-  String get verifyInvalidCode;
-
-  /// key: verify.verify
-  ///
-  /// In en, this message translates to:
-  /// **'Confirm Code'**
-  String get verifyVerify;
-
-  /// key: verify.resendPrompt
-  ///
-  /// In en, this message translates to:
-  /// **'Didn\'\'t get the code?'**
-  String get verifyResendPrompt;
-
-  /// key: verify.resendCode
-  ///
-  /// In en, this message translates to:
-  /// **'Resend'**
-  String get verifyResendCode;
-
-  /// key: verify.resendIn
-  ///
-  /// In en, this message translates to:
-  /// **'You can resend in {seconds} seconds'**
-  String verifyResendIn(int seconds);
-
-  /// key: verify.codeResent
-  ///
-  /// In en, this message translates to:
-  /// **'Code resent successfully'**
-  String get verifyCodeResent;
-
-  /// key: verify.resendFailed
-  ///
-  /// In en, this message translates to:
-  /// **'Failed to resend code, please try again'**
-  String get verifyResendFailed;
-
-  /// key: verify.successTitle
-  ///
-  /// In en, this message translates to:
-  /// **'Verified Successfully'**
-  String get verifySuccessTitle;
-
-  /// key: verify.successSubtitle
-  ///
-  /// In en, this message translates to:
-  /// **'Setting up your account...'**
-  String get verifySuccessSubtitle;
-
   /// key: home.title
   ///
   /// In en, this message translates to:
   /// **'Pic Color'**
   String get homeTitle;
-
-  /// key: form.required
-  ///
-  /// In en, this message translates to:
-  /// **'This field is required'**
-  String get formRequired;
-
-  /// key: form.select
-  ///
-  /// In en, this message translates to:
-  /// **'Select'**
-  String get formSelect;
-
-  /// key: form.selectDate
-  ///
-  /// In en, this message translates to:
-  /// **'Select date'**
-  String get formSelectDate;
-
-  /// key: form.selectLocation
-  ///
-  /// In en, this message translates to:
-  /// **'Select location'**
-  String get formSelectLocation;
-
-  /// key: form.useCurrentLocation
-  ///
-  /// In en, this message translates to:
-  /// **'Use my current location'**
-  String get formUseCurrentLocation;
-
-  /// key: form.chooseImage
-  ///
-  /// In en, this message translates to:
-  /// **'Choose image'**
-  String get formChooseImage;
-
-  /// key: form.chooseFile
-  ///
-  /// In en, this message translates to:
-  /// **'Choose file'**
-  String get formChooseFile;
-
-  /// key: form.camera
-  ///
-  /// In en, this message translates to:
-  /// **'Camera'**
-  String get formCamera;
-
-  /// key: form.gallery
-  ///
-  /// In en, this message translates to:
-  /// **'Gallery'**
-  String get formGallery;
-
-  /// key: form.remove
-  ///
-  /// In en, this message translates to:
-  /// **'Remove'**
-  String get formRemove;
-
-  /// key: form.search
-  ///
-  /// In en, this message translates to:
-  /// **'Search'**
-  String get formSearch;
-
-  /// key: form.showPassword
-  ///
-  /// In en, this message translates to:
-  /// **'Show password'**
-  String get formShowPassword;
-
-  /// key: form.hidePassword
-  ///
-  /// In en, this message translates to:
-  /// **'Hide password'**
-  String get formHidePassword;
-
-  /// key: form.change
-  ///
-  /// In en, this message translates to:
-  /// **'Change'**
-  String get formChange;
 
   /// key: settings.themeLight
   ///
@@ -457,12 +175,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Dark'**
   String get settingsThemeDark;
-
-  /// key: settings.themeSystem
-  ///
-  /// In en, this message translates to:
-  /// **'System default'**
-  String get settingsThemeSystem;
 
   /// key: errors.platform
   ///
@@ -499,18 +211,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Welcome to Pic Color'**
   String get permissionsTitle;
-
-  /// key: overlay_bubble.title
-  ///
-  /// In en, this message translates to:
-  /// **'Bubble'**
-  String get overlayBubbleTitle;
-
-  /// key: inspector.title
-  ///
-  /// In en, this message translates to:
-  /// **'Frozen screen'**
-  String get inspectorTitle;
 
   /// key: home.bubbleRunning
   ///
@@ -601,12 +301,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Close'**
   String get overlayBubbleClose;
-
-  /// key: inspector.frozen
-  ///
-  /// In en, this message translates to:
-  /// **'Frozen'**
-  String get inspectorFrozen;
 
   /// key: inspector.captureAgain
   ///
@@ -740,12 +434,6 @@ abstract class AppLocalizations {
   /// **'Tap the value to change the format'**
   String get pickerFormatHint;
 
-  /// key: picker.contrast
-  ///
-  /// In en, this message translates to:
-  /// **'Contrast'**
-  String get pickerContrast;
-
   /// key: picker.onWhite
   ///
   /// In en, this message translates to:
@@ -859,12 +547,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Search by code, app or note'**
   String get librarySearchHint;
-
-  /// key: library.search
-  ///
-  /// In en, this message translates to:
-  /// **'Search'**
-  String get librarySearch;
 
   /// key: library.groupByApp
   ///
@@ -1850,12 +1532,6 @@ abstract class AppLocalizations {
   /// **'Choose collections'**
   String get collectionsPickerTitle;
 
-  /// key: collections.saved
-  ///
-  /// In en, this message translates to:
-  /// **'Saved'**
-  String get collectionsSaved;
-
   /// key: collections.failed
   ///
   /// In en, this message translates to:
@@ -2239,12 +1915,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Camera'**
   String get homeCameraOpen;
-
-  /// key: camera.title
-  ///
-  /// In en, this message translates to:
-  /// **'Camera'**
-  String get cameraTitle;
 
   /// key: camera.freeze
   ///

@@ -15,7 +15,7 @@ void main(List<String> args) {
   if (args.isEmpty || args.first.startsWith('-')) {
     stderr.writeln(
       'usage: dart run tool/create_feature.dart <snake_name> '
-      '[--group <group>] [--no-remote] [--local] [--paged]',
+      '[--group <group>] [--paged]',
     );
     exit(64);
   }
@@ -28,8 +28,6 @@ void main(List<String> args) {
   final group = groupIndex >= 0 && groupIndex + 1 < args.length
       ? args[groupIndex + 1]
       : null;
-  final withRemote = !args.contains('--no-remote');
-  final withLocal = args.contains('--local');
   final paged = args.contains('--paged');
 
   final package = _packageName();
@@ -55,27 +53,17 @@ void main(List<String> args) {
     // ---- data: models -----------------------------------------------------
     '$root/data/models/requests/get_${snake}_request.dart': paged
         ? '''
-import 'package:$package/core/common/pagination/pagination.dart';
-
-class Get${pascal}Request with PagedRequest {
+class Get${pascal}Request {
   const Get${pascal}Request({this.page = 1, this.search});
 
-  @override
   final int page;
   final String? search;
-
-  Map<String, dynamic> toJson() => {
-    ...pagingJson,
-    if (search != null && search!.isNotEmpty) 'search': search,
-  };
 }
 '''
         : '''
 /// Empty today; filters are added here so the abstract never changes.
 class Get${pascal}Request {
   const Get${pascal}Request();
-
-  Map<String, dynamic> toJson() => const {};
 }
 ''',
     '$root/data/models/responses/${snake}_response.dart':
@@ -95,51 +83,15 @@ class ${pascal}Response {
 }
 ''',
     // ---- data: data sources ----------------------------------------------
-    if (withRemote)
-      '$root/data/data_sources/${snake}_remote_data_source.dart':
-          '''
-${pagedImport}import '$imp/data/models/requests/get_${snake}_request.dart';
-import '$imp/data/models/responses/${snake}_response.dart';
-
-abstract class ${pascal}RemoteDataSource {
-  Future<$result> get$pascal(Get${pascal}Request request);
-}
-''',
-    if (withRemote)
-      '$root/data/data_sources/${snake}_remote_data_source_impl.dart':
-          '''
-${pagedImport}import 'package:$package/core/network/api_constants.dart';
-import 'package:$package/core/network/api_consumer.dart';
-import '$imp/data/models/requests/get_${snake}_request.dart';
-import '$imp/data/models/responses/${snake}_response.dart';
-import '${snake}_remote_data_source.dart';
-
-class ${pascal}RemoteDataSourceImpl implements ${pascal}RemoteDataSource {
-  ${pascal}RemoteDataSourceImpl(this._apiConsumer);
-
-  final ApiConsumer _apiConsumer;
-
-  @override
-  Future<$result> get$pascal(Get${pascal}Request request) {
-    return _apiConsumer.get(
-      ApiConstants.$camel,
-      queryParameters: request.toJson(),
-      parser: (data) => ${paged ? 'PagedResponse.fromJson(\n        data as Map<String, dynamic>,\n        ${pascal}Response.fromJson,\n      )' : '${pascal}Response.fromJson(data as Map<String, dynamic>)'},
-    );
-  }
-}
-''',
-    if (withLocal)
-      '$root/data/data_sources/${snake}_local_data_source.dart':
-          '''
+    '$root/data/data_sources/${snake}_local_data_source.dart':
+        '''
 abstract class ${pascal}LocalDataSource {
   List<Map<String, dynamic>> readCached();
   Future<void> writeCached(List<Map<String, dynamic>> value);
 }
 ''',
-    if (withLocal)
-      '$root/data/data_sources/${snake}_local_data_source_impl.dart':
-          '''
+    '$root/data/data_sources/${snake}_local_data_source_impl.dart':
+        '''
 import 'package:$package/core/cache/local_storage.dart';
 import '${snake}_local_data_source.dart';
 
@@ -173,36 +125,39 @@ abstract class ${pascal}Repository {
         '''
 ${pagedImport}import 'package:$package/core/error/error_handler.dart';
 import 'package:$package/core/network/api_result.dart';
-${withRemote ? "import '$imp/data/data_sources/${snake}_remote_data_source.dart';\n" : ''}${withLocal ? "import '$imp/data/data_sources/${snake}_local_data_source.dart';\n" : ''}import '$imp/data/models/requests/get_${snake}_request.dart';
+import '$imp/data/data_sources/${snake}_local_data_source.dart';
+import '$imp/data/models/requests/get_${snake}_request.dart';
 import '$imp/data/models/responses/${snake}_response.dart';
 import '$imp/domain/repositories/${snake}_repository.dart';
 
 class ${pascal}RepositoryImpl implements ${pascal}Repository {
-  ${pascal}RepositoryImpl(${withRemote ? 'this._remoteDataSource' : ''}${withRemote && withLocal ? ', ' : ''}${withLocal ? 'this._localDataSource' : ''});
-${withRemote ? '\n  final ${pascal}RemoteDataSource _remoteDataSource;' : ''}${withLocal ? '\n  final ${pascal}LocalDataSource _localDataSource;' : ''}
+  ${pascal}RepositoryImpl(this._localDataSource);
+
+  final ${pascal}LocalDataSource _localDataSource;
 
   @override
   Future<ApiResult<$result>> get$pascal(Get${pascal}Request request) =>
-${withRemote
-            ? '      ErrorHandler.guard(() => _remoteDataSource.get$pascal(request));'
-            : paged
-            ? "      ErrorHandler.guard(() async {\n        final cached = _localDataSource.readCached();\n        return PagedResponse.single(cached.map(${pascal}Response.fromJson).toList());\n      });"
-            : "      ErrorHandler.guard(() async {\n        final cached = _localDataSource.readCached();\n        return ${pascal}Response.fromJson(cached.isEmpty ? const <String, dynamic>{} : cached.first);\n      });"}
+${paged ? "      ErrorHandler.guard(() async {\n        final cached = _localDataSource.readCached();\n        return PagedResponse.single(cached.map(${pascal}Response.fromJson).toList());\n      });" : "      ErrorHandler.guard(() async {\n        final cached = _localDataSource.readCached();\n        return ${pascal}Response.fromJson(cached.isEmpty ? const <String, dynamic>{} : cached.first);\n      });"}
 }
 ''',
     // ---- di ---------------------------------------------------------------
     '$root/di/${snake}_di.dart':
         '''
 import 'package:$package/core/locator/service_locator.dart';
-${withRemote ? "import '$imp/data/data_sources/${snake}_remote_data_source.dart';\nimport '$imp/data/data_sources/${snake}_remote_data_source_impl.dart';\n" : ''}${withLocal ? "import '$imp/data/data_sources/${snake}_local_data_source.dart';\nimport '$imp/data/data_sources/${snake}_local_data_source_impl.dart';\n" : ''}import '$imp/data/repositories/${snake}_repository_impl.dart';
+import '$imp/data/data_sources/${snake}_local_data_source.dart';
+import '$imp/data/data_sources/${snake}_local_data_source_impl.dart';
+import '$imp/data/repositories/${snake}_repository_impl.dart';
 import '$imp/domain/repositories/${snake}_repository.dart';
 
 class ${pascal}DI {
   const ${pascal}DI._();
 
   static void setup() {
-${withRemote ? '    sl.registerLazySingleton<${pascal}RemoteDataSource>(\n      () => ${pascal}RemoteDataSourceImpl(sl()),\n    );\n' : ''}${withLocal ? '    sl.registerLazySingleton<${pascal}LocalDataSource>(\n      () => ${pascal}LocalDataSourceImpl(sl()),\n    );\n' : ''}    sl.registerLazySingleton<${pascal}Repository>(
-      () => ${pascal}RepositoryImpl(${withRemote ? 'sl()' : ''}${withRemote && withLocal ? ', ' : ''}${withLocal ? 'sl()' : ''}),
+    sl.registerLazySingleton<${pascal}LocalDataSource>(
+      () => ${pascal}LocalDataSourceImpl(sl()),
+    );
+    sl.registerLazySingleton<${pascal}Repository>(
+      () => ${pascal}RepositoryImpl(sl()),
     );
   }
 }
@@ -500,7 +455,6 @@ class ${pascal}View extends StatelessWidget {
     file.writeAsStringSync(entry.value.trimLeft());
   }
   _addArbKeys(snake, camel, pascal);
-  _addApiConstant(camel, snake);
 
   Process.runSync('dart', ['format', root]);
   stdout
@@ -533,19 +487,6 @@ void _addArbKeys(String snake, String camel, String pascal) {
       '${const JsonEncoder.withIndent('  ').convert(map)}\n',
     );
   }
-}
-
-void _addApiConstant(String camel, String snake) {
-  final file = File('lib/core/network/api_constants.dart');
-  var source = file.readAsStringSync();
-  if (source.contains('static const String $camel =')) return;
-  final marker = '  // Location — DISABLED';
-  final line =
-      "  // ${_title(snake)}\n  static const String $camel = 'api/v1/${snake.replaceAll('_', '-')}';\n\n";
-  source = source.contains(marker)
-      ? source.replaceFirst(marker, '$line$marker')
-      : source.replaceFirst(RegExp(r'\n}\s*$'), '\n$line}\n');
-  file.writeAsStringSync(source);
 }
 
 String _packageName() {

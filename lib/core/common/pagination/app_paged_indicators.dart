@@ -117,7 +117,6 @@ class AppPagedEmpty extends StatelessWidget {
     required this.title,
     this.message,
     this.icon,
-    this.svgAsset,
     this.actionLabel,
     this.onAction,
   });
@@ -125,7 +124,6 @@ class AppPagedEmpty extends StatelessWidget {
   final String title;
   final String? message;
   final IconData? icon;
-  final String? svgAsset;
   final String? actionLabel;
   final VoidCallback? onAction;
 
@@ -136,7 +134,6 @@ class AppPagedEmpty extends StatelessWidget {
       title: title,
       message: message,
       icon: icon,
-      svgAsset: svgAsset,
       actionLabel: actionLabel,
       onAction: onAction,
     );

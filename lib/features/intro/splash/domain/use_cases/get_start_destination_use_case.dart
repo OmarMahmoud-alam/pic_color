@@ -2,19 +2,15 @@ import 'package:pic_color/features/intro/splash/data/models/requests/splash_requ
 import 'package:pic_color/features/intro/splash/domain/repositories/splash_repository.dart';
 
 /// Presentation maps it to a route, so the domain never imports the router.
-enum StartDestination { onboarding, permissions, home }
+enum StartDestination { permissions, home }
 
-/// There is no sign-in. A missing required permission always wins: the
-/// bubble cannot run without it (FR-018, FR-021). The intro carousel is off;
-/// pass `onboardingEnabled: true` to show it once.
+/// There is no sign-in and no intro carousel: the permissions screen is the
+/// intro. A missing required permission always wins, because the bubble
+/// cannot run without it (FR-018, FR-021).
 class GetStartDestinationUseCase {
-  GetStartDestinationUseCase(
-    this._repository, {
-    this.onboardingEnabled = false,
-  });
+  GetStartDestinationUseCase(this._repository);
 
   final SplashRepository _repository;
-  final bool onboardingEnabled;
 
   Future<StartDestination> call(SplashRequest request) async {
     final permissions = await _repository.hasRequiredPermissions(request);
@@ -23,11 +19,6 @@ class GetStartDestinationUseCase {
       onSuccess: (granted) => granted,
       onFailure: (_) => false,
     );
-    if (!granted) {
-      return StartDestination.permissions;
-    }
-    if (!onboardingEnabled) return StartDestination.home;
-    final onboardingSeen = await _repository.isOnboardingSeen(request);
-    return onboardingSeen ? StartDestination.home : StartDestination.onboarding;
+    return granted ? StartDestination.home : StartDestination.permissions;
   }
 }

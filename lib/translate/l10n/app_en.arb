@@ -4,15 +4,6 @@
   "@appTitle": {
     "description": "key: appTitle"
   },
-  "commonUpdateAvailable": "A new version ({version}) is available — update from the store",
-  "@commonUpdateAvailable": {
-    "description": "key: common.updateAvailable",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
   "commonRetry": "Try Again",
   "@commonRetry": {
     "description": "key: common.retry"
@@ -20,22 +11,6 @@
   "commonErrorTitle": "Something went wrong",
   "@commonErrorTitle": {
     "description": "key: common.errorTitle"
-  },
-  "commonLinkFailed": "Couldn''t open this link on your device",
-  "@commonLinkFailed": {
-    "description": "key: common.linkFailed"
-  },
-  "commonToastSuccessTitle": "Done successfully",
-  "@commonToastSuccessTitle": {
-    "description": "key: common.toast.successTitle"
-  },
-  "commonToastFailureTitle": "Something went wrong",
-  "@commonToastFailureTitle": {
-    "description": "key: common.toast.failureTitle"
-  },
-  "commonToastInfoTitle": "Heads up",
-  "@commonToastInfoTitle": {
-    "description": "key: common.toast.infoTitle"
   },
   "commonTimeJustNow": "Just now",
   "@commonTimeJustNow": {
@@ -72,190 +47,17 @@
       }
     }
   },
-  "errorsServer": "A server error occurred, please try again later",
-  "@errorsServer": {
-    "description": "key: errors.server"
-  },
-  "errorsValidation": "The submitted data is invalid",
-  "@errorsValidation": {
-    "description": "key: errors.validation"
-  },
-  "errorsUnauthorized": "Your session has expired, please sign in again",
-  "@errorsUnauthorized": {
-    "description": "key: errors.unauthorized"
-  },
   "errorsForbidden": "You don''t have permission to do this",
   "@errorsForbidden": {
     "description": "key: errors.forbidden"
-  },
-  "errorsNoInternet": "No internet connection",
-  "@errorsNoInternet": {
-    "description": "key: errors.noInternet"
-  },
-  "errorsNetwork": "Couldn''t reach the server",
-  "@errorsNetwork": {
-    "description": "key: errors.network"
-  },
-  "errorsTimeout": "The connection timed out, please try again",
-  "@errorsTimeout": {
-    "description": "key: errors.timeout"
-  },
-  "errorsCancelled": "The request was cancelled",
-  "@errorsCancelled": {
-    "description": "key: errors.cancelled"
   },
   "errorsUnknown": "An unexpected error occurred, please try again",
   "@errorsUnknown": {
     "description": "key: errors.unknown"
   },
-  "onboardingTitle1": "Double your profits and customers",
-  "@onboardingTitle1": {
-    "description": "key: onboarding.title1"
-  },
-  "onboardingSubtitle1": "Track new cleaning and laundry requests straight from the app and start working with one tap.",
-  "@onboardingSubtitle1": {
-    "description": "key: onboarding.subtitle1"
-  },
-  "onboardingTitle2": "Accept or decline with ease",
-  "@onboardingTitle2": {
-    "description": "key: onboarding.title2"
-  },
-  "onboardingSubtitle2": "Review each request''s details and decide if it suits you with one tap.",
-  "@onboardingSubtitle2": {
-    "description": "key: onboarding.subtitle2"
-  },
-  "onboardingTitle3": "Track order status",
-  "@onboardingTitle3": {
-    "description": "key: onboarding.title3"
-  },
-  "onboardingSubtitle3": "Update the order status from start to finish and keep customers in the loop.",
-  "@onboardingSubtitle3": {
-    "description": "key: onboarding.subtitle3"
-  },
-  "onboardingNext": "Next",
-  "@onboardingNext": {
-    "description": "key: onboarding.next"
-  },
-  "onboardingSkip": "Skip",
-  "@onboardingSkip": {
-    "description": "key: onboarding.skip"
-  },
-  "onboardingLogin": "Sign In",
-  "@onboardingLogin": {
-    "description": "key: onboarding.login"
-  },
-  "verifyTitle": "Confirm Sign In",
-  "@verifyTitle": {
-    "description": "key: verify.title"
-  },
-  "verifySubtitle": "Enter the 6-digit verification code to sign in to your account",
-  "@verifySubtitle": {
-    "description": "key: verify.subtitle"
-  },
-  "verifyIncompleteCode": "Please enter the full code",
-  "@verifyIncompleteCode": {
-    "description": "key: verify.incompleteCode"
-  },
-  "verifyInvalidCode": "Invalid code, please try again",
-  "@verifyInvalidCode": {
-    "description": "key: verify.invalidCode"
-  },
-  "verifyVerify": "Confirm Code",
-  "@verifyVerify": {
-    "description": "key: verify.verify"
-  },
-  "verifyResendPrompt": "Didn''t get the code?",
-  "@verifyResendPrompt": {
-    "description": "key: verify.resendPrompt"
-  },
-  "verifyResendCode": "Resend",
-  "@verifyResendCode": {
-    "description": "key: verify.resendCode"
-  },
-  "verifyResendIn": "You can resend in {seconds} seconds",
-  "@verifyResendIn": {
-    "description": "key: verify.resendIn",
-    "placeholders": {
-      "seconds": {
-        "type": "int"
-      }
-    }
-  },
-  "verifyCodeResent": "Code resent successfully",
-  "@verifyCodeResent": {
-    "description": "key: verify.codeResent"
-  },
-  "verifyResendFailed": "Failed to resend code, please try again",
-  "@verifyResendFailed": {
-    "description": "key: verify.resendFailed"
-  },
-  "verifySuccessTitle": "Verified Successfully",
-  "@verifySuccessTitle": {
-    "description": "key: verify.successTitle"
-  },
-  "verifySuccessSubtitle": "Setting up your account...",
-  "@verifySuccessSubtitle": {
-    "description": "key: verify.successSubtitle"
-  },
   "homeTitle": "Pic Color",
   "@homeTitle": {
     "description": "key: home.title"
-  },
-  "formRequired": "This field is required",
-  "@formRequired": {
-    "description": "key: form.required"
-  },
-  "formSelect": "Select",
-  "@formSelect": {
-    "description": "key: form.select"
-  },
-  "formSelectDate": "Select date",
-  "@formSelectDate": {
-    "description": "key: form.selectDate"
-  },
-  "formSelectLocation": "Select location",
-  "@formSelectLocation": {
-    "description": "key: form.selectLocation"
-  },
-  "formUseCurrentLocation": "Use my current location",
-  "@formUseCurrentLocation": {
-    "description": "key: form.useCurrentLocation"
-  },
-  "formChooseImage": "Choose image",
-  "@formChooseImage": {
-    "description": "key: form.chooseImage"
-  },
-  "formChooseFile": "Choose file",
-  "@formChooseFile": {
-    "description": "key: form.chooseFile"
-  },
-  "formCamera": "Camera",
-  "@formCamera": {
-    "description": "key: form.camera"
-  },
-  "formGallery": "Gallery",
-  "@formGallery": {
-    "description": "key: form.gallery"
-  },
-  "formRemove": "Remove",
-  "@formRemove": {
-    "description": "key: form.remove"
-  },
-  "formSearch": "Search",
-  "@formSearch": {
-    "description": "key: form.search"
-  },
-  "formShowPassword": "Show password",
-  "@formShowPassword": {
-    "description": "key: form.showPassword"
-  },
-  "formHidePassword": "Hide password",
-  "@formHidePassword": {
-    "description": "key: form.hidePassword"
-  },
-  "formChange": "Change",
-  "@formChange": {
-    "description": "key: form.change"
   },
   "settingsThemeLight": "Light",
   "@settingsThemeLight": {
@@ -264,10 +66,6 @@
   "settingsThemeDark": "Dark",
   "@settingsThemeDark": {
     "description": "key: settings.themeDark"
-  },
-  "settingsThemeSystem": "System default",
-  "@settingsThemeSystem": {
-    "description": "key: settings.themeSystem"
   },
   "errorsPlatform": "Something went wrong on the device, please try again",
   "@errorsPlatform": {
@@ -292,14 +90,6 @@
   "permissionsTitle": "Welcome to Pic Color",
   "@permissionsTitle": {
     "description": "key: permissions.title"
-  },
-  "overlayBubbleTitle": "Bubble",
-  "@overlayBubbleTitle": {
-    "description": "key: overlay_bubble.title"
-  },
-  "inspectorTitle": "Frozen screen",
-  "@inspectorTitle": {
-    "description": "key: inspector.title"
   },
   "homeBubbleRunning": "The bubble is on",
   "@homeBubbleRunning": {
@@ -360,10 +150,6 @@
   "overlayBubbleClose": "Close",
   "@overlayBubbleClose": {
     "description": "key: overlay_bubble.close"
-  },
-  "inspectorFrozen": "Frozen",
-  "@inspectorFrozen": {
-    "description": "key: inspector.frozen"
   },
   "inspectorCaptureAgain": "Capture again",
   "@inspectorCaptureAgain": {
@@ -453,10 +239,6 @@
   "@pickerFormatHint": {
     "description": "key: picker.formatHint"
   },
-  "pickerContrast": "Contrast",
-  "@pickerContrast": {
-    "description": "key: picker.contrast"
-  },
   "pickerOnWhite": "White",
   "@pickerOnWhite": {
     "description": "key: picker.onWhite"
@@ -540,10 +322,6 @@
   "librarySearchHint": "Search by code, app or note",
   "@librarySearchHint": {
     "description": "key: library.searchHint"
-  },
-  "librarySearch": "Search",
-  "@librarySearch": {
-    "description": "key: library.search"
   },
   "libraryGroupByApp": "By app",
   "@libraryGroupByApp": {
@@ -1267,10 +1045,6 @@
   "@collectionsPickerTitle": {
     "description": "key: collections.pickerTitle"
   },
-  "collectionsSaved": "Saved",
-  "@collectionsSaved": {
-    "description": "key: collections.saved"
-  },
   "collectionsFailed": "Something went wrong, try again",
   "@collectionsFailed": {
     "description": "key: collections.failed"
@@ -1575,10 +1349,6 @@
   "homeCameraOpen": "Camera",
   "@homeCameraOpen": {
     "description": "key: home.cameraOpen"
-  },
-  "cameraTitle": "Camera",
-  "@cameraTitle": {
-    "description": "key: camera.title"
   },
   "cameraFreeze": "Freeze the frame",
   "@cameraFreeze": {
