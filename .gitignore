@@ -56,3 +56,4 @@ CLAUDE.md
 
 # Build artifacts collected by tool/build.sh
 dist/
+.specify/
